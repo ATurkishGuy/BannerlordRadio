@@ -1,0 +1,29 @@
+<Brushes>
+  <Brush Name="BannerlordRadio.Hit">
+    <Layers>
+      <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" AlphaFactor="0" />
+    </Layers>
+    <Styles>
+      <Style Name="Default"><BrushLayer Name="Default" AlphaFactor="0" /></Style>
+      <Style Name="Disabled"><BrushLayer Name="Default" AlphaFactor="0" /></Style>
+      <Style Name="Hovered"><BrushLayer Name="Default" AlphaFactor="0" /></Style>
+      <Style Name="Pressed"><BrushLayer Name="Default" AlphaFactor="0" /></Style>
+      <Style Name="Selected"><BrushLayer Name="Default" AlphaFactor="0" /></Style>
+    </Styles>
+  </Brush>
+  <Brush Name="BannerlordRadio.PressFeedback" TransitionDuration="0.08">
+    <Layers>
+      <BrushLayer Name="Shade" Sprite="BlankWhiteSquare_9" Color="#21140DFF" AlphaFactor="0" />
+    </Layers>
+    <Styles>
+      <Style Name="Default"><BrushLayer Name="Shade" AlphaFactor="0" /></Style>
+      <Style Name="Hovered"><BrushLayer Name="Shade" AlphaFactor="0" /></Style>
+      <Style Name="Selected"><BrushLayer Name="Shade" AlphaFactor="0" /></Style>
+      <Style Name="Disabled"><BrushLayer Name="Shade" AlphaFactor="0" /></Style>
+      <Style Name="Pressed"><BrushLayer Name="Shade" AlphaFactor="0.24" /></Style>
+    </Styles>
+  </Brush>
+  <Brush Name="BannerlordRadio.InfoGlyph" Font="Galahad" TextHorizontalAlignment="Center" TextVerticalAlignment="Center">
+    <Styles><Style Name="Default" FontColor="#2A180DFF" FontSize="21" /></Styles>
+  </Brush>
+</Brushes>

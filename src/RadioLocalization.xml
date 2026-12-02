@@ -1,0 +1,1321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Localization>
+  <Locale id="en" name="English" game="English">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">No track selected</Text>
+    <Text id="NoSongs">No tracks in the music folder.</Text>
+    <Text id="All">All</Text>
+    <Text id="VanillaSongs">Vanilla Songs</Text>
+    <Text id="PlaylistFolderSuffix"> (folder)</Text>
+    <Text id="Play">Play</Text>
+    <Text id="Pause">Pause</Text>
+    <Text id="Previous">Previous</Text>
+    <Text id="Next">Next</Text>
+    <Text id="Shuffle">Shuffle</Text>
+    <Text id="Repeat">Repeat</Text>
+    <Text id="Volume">Volume</Text>
+    <Text id="OpenFolder">Open Folder</Text>
+    <Text id="Refresh">Refresh</Text>
+    <Text id="CreateList">Create Playlist</Text>
+    <Text id="DeleteList">Delete Playlist</Text>
+    <Text id="Cancel">Cancel</Text>
+    <Text id="Create">Create</Text>
+    <Text id="ListName">Playlist name</Text>
+    <Text id="GamePaused">Game paused</Text>
+    <Text id="DeleteQuestion">Delete the playlist “{0}”? Your music files will stay on your computer.</Text>
+    <Text id="InvalidName">Enter a valid folder name (48 characters max).</Text>
+    <Text id="DuplicateName">A playlist with this name already exists.</Text>
+    <Text id="PlaylistError">The playlist could not be updated.</Text>
+    <Text id="Tracks">Tracks</Text>
+    <Text id="Close">Close</Text>
+    <Text id="Unreadable">Could not play the track.</Text>
+    <Text id="Aserai">Aserai</Text>
+    <Text id="Battania">Battania</Text>
+    <Text id="Empire">Empire</Text>
+    <Text id="Khuzait">Khuzait</Text>
+    <Text id="Sturgia">Sturgia</Text>
+    <Text id="Vlandia">Vlandia</Text>
+    <Text id="MainTheme">Main Theme</Text>
+    <Text id="MainThemeVariation">Main Theme Variation</Text>
+    <Text id="CampaignTheme">Campaign Theme</Text>
+    <Text id="DramaticTheme">Dramatic Theme</Text>
+    <Text id="EpicTheme">Epic Theme</Text>
+    <Text id="FolkTheme">Folk Theme</Text>
+    <Text id="NordCampaign">Nord Campaign</Text>
+    <Text id="Language">Language</Text>
+    <Text id="Automatic">Follow game language</Text>
+    <Text id="Classical">Classic</Text>
+    <Text id="Settings">Settings</Text>
+    <Text id="GameMusicOn">Game music on</Text>
+    <Text id="GameMusicOff">Game music off</Text>
+    <Text id="GameMusicHintOn">On: Game music can play when the radio is paused or stopped.</Text>
+    <Text id="GameMusicHintOff">Off (default): Game music stays silent when the radio is paused or stopped.</Text>
+    <Text id="PasteLink">Paste</Text>
+    <Text id="SongName">Display name</Text>
+    <Text id="RenameSong">Rename track</Text>
+    <Text id="SaveSongName">Save</Text>
+    <Text id="RemoveSong">Remove track</Text>
+    <Text id="RemoveSongQuestion">Remove “{0}” from the radio?
+The original file will stay on disk.</Text>
+    <Text id="ConnectingAudio">Connecting to audio…</Text>
+    <Text id="Stations">Radio Stations</Text>
+    <Text id="AddStation">Add Station</Text>
+    <Text id="EditStation">Edit station</Text>
+    <Text id="StationName">Station name</Text>
+    <Text id="StationAddress">Live stream URL (HTTP or HTTPS)</Text>
+    <Text id="InvalidStation">Enter a station name and direct HTTP or HTTPS stream URL.</Text>
+    <Text id="StationError">Could not connect to or update the radio station.</Text>
+    <Text id="CountryScan">Scan Country</Text>
+    <Text id="CountryCodePrompt">Country code (TR, DE, GB, US…)</Text>
+    <Text id="InvalidCountry">Enter a two-letter country code.</Text>
+    <Text id="CountryScanning">Scanning…</Text>
+    <Text id="SavedStations">Saved</Text>
+    <Text id="NoStations">No stations found for this country.</Text>
+    <Text id="NoSavedStations">Scan a country or add a station.</Text>
+    <Text id="CountryError">Could not connect to the station directory.</Text>
+  </Locale>
+  <Locale id="tr" name="Türkçe" game="Türkçe">
+    <Text id="Title">Bannerlord Radyo</Text>
+    <Text id="NoSong">Parça seçilmedi</Text>
+    <Text id="NoSongs">Müzik klasöründe parça yok.</Text>
+    <Text id="All">Tümü</Text>
+    <Text id="VanillaSongs">Oyun Müzikleri</Text>
+    <Text id="PlaylistFolderSuffix"> (klasör)</Text>
+    <Text id="Play">Oynat</Text>
+    <Text id="Pause">Duraklat</Text>
+    <Text id="Previous">Önceki</Text>
+    <Text id="Next">Sonraki</Text>
+    <Text id="Shuffle">Karışık</Text>
+    <Text id="Repeat">Tekrar</Text>
+    <Text id="Volume">Ses</Text>
+    <Text id="OpenFolder">Klasörü Aç</Text>
+    <Text id="Refresh">Yenile</Text>
+    <Text id="CreateList">Oynatma Listesi Oluştur</Text>
+    <Text id="DeleteList">Listeyi Sil</Text>
+    <Text id="Cancel">Vazgeç</Text>
+    <Text id="Create">Oluştur</Text>
+    <Text id="ListName">Oynatma listesi adı</Text>
+    <Text id="GamePaused">Oyun duraklatıldı</Text>
+    <Text id="DeleteQuestion">“{0}” oynatma listesini silmek istediğinizden emin misiniz? Şarkı dosyaları bilgisayarınızda kalacak.</Text>
+    <Text id="InvalidName">Geçerli bir klasör adı girin (en fazla 48 karakter).</Text>
+    <Text id="DuplicateName">Bu adda bir oynatma listesi zaten var.</Text>
+    <Text id="PlaylistError">Oynatma listesi güncellenemedi.</Text>
+    <Text id="Tracks">Parçalar</Text>
+    <Text id="Close">Kapat</Text>
+    <Text id="Unreadable">Parça çalınamadı.</Text>
+    <Text id="Aserai">Aseray</Text>
+    <Text id="Battania">Batanya</Text>
+    <Text id="Empire">İmparatorluk</Text>
+    <Text id="Khuzait">Kuzait</Text>
+    <Text id="Sturgia">Sturgiya</Text>
+    <Text id="Vlandia">Vlandiya</Text>
+    <Text id="MainTheme">Ana Tema</Text>
+    <Text id="MainThemeVariation">Ana Tema Varyasyonu</Text>
+    <Text id="CampaignTheme">Sefer Teması</Text>
+    <Text id="DramaticTheme">Dramatik Tema</Text>
+    <Text id="EpicTheme">Epik Tema</Text>
+    <Text id="FolkTheme">Halk Teması</Text>
+    <Text id="NordCampaign">Nord Seferi</Text>
+    <Text id="Language">Dil</Text>
+    <Text id="Automatic">Oyun dilini kullan</Text>
+    <Text id="Classical">Klasik</Text>
+    <Text id="Settings">Ayarlar</Text>
+    <Text id="GameMusicOn">Oyun müziği açık</Text>
+    <Text id="GameMusicOff">Oyun müziği kapalı</Text>
+    <Text id="GameMusicHintOn">Açık: Radyo duraklatıldığında veya durduğunda oyun müziğine izin verilir.</Text>
+    <Text id="GameMusicHintOff">Kapalı (varsayılan): Radyo duraklatılınca veya durunca oyun müziği sessiz kalır.</Text>
+    <Text id="PasteLink">Yapıştır</Text>
+    <Text id="SongName">Görünen ad</Text>
+    <Text id="RenameSong">Parçayı yeniden adlandır</Text>
+    <Text id="SaveSongName">Kaydet</Text>
+    <Text id="RemoveSong">Parçayı sil</Text>
+    <Text id="RemoveSongQuestion">“{0}” radyodan kaldırılsın mı?
+Asıl dosya diskte kalacak.</Text>
+    <Text id="ConnectingAudio">Ses bağlantısı kuruluyor…</Text>
+    <Text id="Stations">Radyo İstasyonları</Text>
+    <Text id="AddStation">İstasyon Ekle</Text>
+    <Text id="EditStation">İstasyonu düzenle</Text>
+    <Text id="StationName">İstasyon adı</Text>
+    <Text id="StationAddress">Canlı yayın adresi (HTTP veya HTTPS)</Text>
+    <Text id="InvalidStation">İstasyon adı ve doğrudan HTTP veya HTTPS yayın adresi gir.</Text>
+    <Text id="StationError">Radyo istasyonuna bağlanılamadı veya istasyon güncellenemedi.</Text>
+    <Text id="CountryScan">Ülke Tara</Text>
+    <Text id="CountryCodePrompt">Ülke kodu (TR, DE, GB, US…)</Text>
+    <Text id="InvalidCountry">İki harfli bir ülke kodu gir.</Text>
+    <Text id="CountryScanning">Taranıyor…</Text>
+    <Text id="SavedStations">Kayıtlılar</Text>
+    <Text id="NoStations">Bu ülke için istasyon bulunamadı.</Text>
+    <Text id="NoSavedStations">Bir ülke tara veya istasyon ekle.</Text>
+    <Text id="CountryError">İstasyon dizinine bağlanılamadı.</Text>
+  </Locale>
+  <Locale id="cs" name="Čeština">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">Není vybrána žádná skladba</Text>
+    <Text id="NoSongs">Ve složce s hudbou nejsou žádné skladby.</Text>
+    <Text id="All">Vše</Text>
+    <Text id="VanillaSongs">Hudba ze hry</Text>
+    <Text id="PlaylistFolderSuffix"> (složka)</Text>
+    <Text id="Play">Přehrát</Text>
+    <Text id="Pause">Pozastavit</Text>
+    <Text id="Previous">Předchozí</Text>
+    <Text id="Next">Další</Text>
+    <Text id="Shuffle">Náhodně</Text>
+    <Text id="Repeat">Opakovat</Text>
+    <Text id="Volume">Hlasitost</Text>
+    <Text id="OpenFolder">Otevřít složku</Text>
+    <Text id="Refresh">Obnovit</Text>
+    <Text id="CreateList">Vytvořit seznam skladeb</Text>
+    <Text id="DeleteList">Odstranit seznam skladeb</Text>
+    <Text id="Cancel">Zrušit</Text>
+    <Text id="Create">Vytvořit</Text>
+    <Text id="ListName">Název seznamu skladeb</Text>
+    <Text id="GamePaused">Hra pozastavena</Text>
+    <Text id="DeleteQuestion">Opravdu chcete odstranit seznam skladeb „{0}“? Hudební soubory zůstanou ve vašem počítači.</Text>
+    <Text id="InvalidName">Zadejte platný název složky (max. 48 znaků).</Text>
+    <Text id="DuplicateName">Seznam skladeb s tímto názvem již existuje.</Text>
+    <Text id="PlaylistError">Seznam skladeb se nepodařilo aktualizovat.</Text>
+    <Text id="Tracks">Skladby</Text>
+    <Text id="Close">Zavřít</Text>
+    <Text id="Unreadable">Skladbu se nepodařilo přehrát.</Text>
+    <Text id="Aserai">Aserajové</Text>
+    <Text id="Battania">Battanijci</Text>
+    <Text id="Empire">Říše</Text>
+    <Text id="Khuzait">Chúzajti</Text>
+    <Text id="Sturgia">Sturgijci</Text>
+    <Text id="Vlandia">Vlandijci</Text>
+    <Text id="MainTheme">Hlavní motiv</Text>
+    <Text id="MainThemeVariation">Variace hlavního motivu</Text>
+    <Text id="CampaignTheme">Motiv tažení</Text>
+    <Text id="DramaticTheme">Dramatický motiv</Text>
+    <Text id="EpicTheme">Epický motiv</Text>
+    <Text id="FolkTheme">Lidový motiv</Text>
+    <Text id="NordCampaign">Tažení Nordů</Text>
+    <Text id="Language">Jazyk</Text>
+    <Text id="Automatic">Jazyk hry</Text>
+    <Text id="Classical">Klasická</Text>
+    <Text id="Settings">Nastavení</Text>
+    <Text id="GameMusicOn">Hudba hry zapnuta</Text>
+    <Text id="GameMusicOff">Hudba hry vypnuta</Text>
+    <Text id="GameMusicHintOn">Zapnuto: Po pozastavení nebo zastavení rádia začne hrát hudba hry.</Text>
+    <Text id="GameMusicHintOff">Vypnuto (výchozí): Hudba hry zůstane ztlumená.</Text>
+  </Locale>
+  <Locale id="de" name="Deutsch" game="Deutsch">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">Kein Titel ausgewählt</Text>
+    <Text id="NoSongs">Keine Titel im Musikordner.</Text>
+    <Text id="All">Alle</Text>
+    <Text id="VanillaSongs">Vanilla-Songs</Text>
+    <Text id="PlaylistFolderSuffix"> (Ordner)</Text>
+    <Text id="Play">Abspielen</Text>
+    <Text id="Pause">Pause</Text>
+    <Text id="Previous">Zurück</Text>
+    <Text id="Next">Weiter</Text>
+    <Text id="Shuffle">Zufall</Text>
+    <Text id="Repeat">Wiederholen</Text>
+    <Text id="Volume">Lautstärke</Text>
+    <Text id="OpenFolder">Ordner öffnen</Text>
+    <Text id="Refresh">Aktualisieren</Text>
+    <Text id="CreateList">Wiedergabeliste erstellen</Text>
+    <Text id="DeleteList">Wiedergabeliste löschen</Text>
+    <Text id="Cancel">Abbrechen</Text>
+    <Text id="Create">Erstellen</Text>
+    <Text id="ListName">Name der Wiedergabeliste</Text>
+    <Text id="GamePaused">Spiel pausiert</Text>
+    <Text id="DeleteQuestion">Möchtest du die Wiedergabeliste „{0}“ wirklich löschen? Deine Musikdateien bleiben auf deinem Computer.</Text>
+    <Text id="InvalidName">Gib einen gültigen Ordnernamen ein (max. 48 Zeichen).</Text>
+    <Text id="DuplicateName">Es gibt bereits eine Wiedergabeliste mit diesem Namen.</Text>
+    <Text id="PlaylistError">Die Wiedergabeliste konnte nicht aktualisiert werden.</Text>
+    <Text id="Tracks">Titel</Text>
+    <Text id="Close">Schließen</Text>
+    <Text id="Unreadable">Der Titel konnte nicht abgespielt werden.</Text>
+    <Text id="Aserai">Aserai</Text>
+    <Text id="Battania">Battania</Text>
+    <Text id="Empire">Imperium</Text>
+    <Text id="Khuzait">Khuzait</Text>
+    <Text id="Sturgia">Sturgia</Text>
+    <Text id="Vlandia">Vlandia</Text>
+    <Text id="MainTheme">Hauptthema</Text>
+    <Text id="MainThemeVariation">Variation des Hauptthemas</Text>
+    <Text id="CampaignTheme">Kampagnenthema</Text>
+    <Text id="DramaticTheme">Dramatisches Thema</Text>
+    <Text id="EpicTheme">Episches Thema</Text>
+    <Text id="FolkTheme">Volkstümliches Thema</Text>
+    <Text id="NordCampaign">Nordische Kampagne</Text>
+    <Text id="Language">Sprache</Text>
+    <Text id="Automatic">Spielsprache verwenden</Text>
+    <Text id="Classical">Klassik</Text>
+    <Text id="Settings">Einstellungen</Text>
+    <Text id="GameMusicOn">Spielmusik an</Text>
+    <Text id="GameMusicOff">Spielmusik aus</Text>
+    <Text id="GameMusicHintOn">An: Wenn das Radio pausiert oder stoppt, läuft die Spielmusik weiter.</Text>
+    <Text id="GameMusicHintOff">Aus (Standard): Die Spielmusik bleibt stumm.</Text>
+  </Locale>
+  <Locale id="es" name="Español (España)">
+    <Text id="Title">Radio de Bannerlord</Text>
+    <Text id="NoSong">No hay ninguna pista seleccionada</Text>
+    <Text id="NoSongs">No hay pistas en la carpeta de música.</Text>
+    <Text id="All">Todo</Text>
+    <Text id="VanillaSongs">Música del juego</Text>
+    <Text id="PlaylistFolderSuffix"> (carpeta)</Text>
+    <Text id="Play">Reproducir</Text>
+    <Text id="Pause">Pausar</Text>
+    <Text id="Previous">Anterior</Text>
+    <Text id="Next">Siguiente</Text>
+    <Text id="Shuffle">Aleatorio</Text>
+    <Text id="Repeat">Repetir</Text>
+    <Text id="Volume">Volumen</Text>
+    <Text id="OpenFolder">Abrir carpeta</Text>
+    <Text id="Refresh">Actualizar</Text>
+    <Text id="CreateList">Crear lista de reproducción</Text>
+    <Text id="DeleteList">Eliminar lista de reproducción</Text>
+    <Text id="Cancel">Cancelar</Text>
+    <Text id="Create">Crear</Text>
+    <Text id="ListName">Nombre de la lista de reproducción</Text>
+    <Text id="GamePaused">Juego en pausa</Text>
+    <Text id="DeleteQuestion">¿Seguro que quieres eliminar la lista de reproducción «{0}»? Tus archivos de música seguirán en tu ordenador.</Text>
+    <Text id="InvalidName">Introduce un nombre de carpeta válido (máximo 48 caracteres).</Text>
+    <Text id="DuplicateName">Ya existe una lista de reproducción con ese nombre.</Text>
+    <Text id="PlaylistError">No se pudo actualizar la lista de reproducción.</Text>
+    <Text id="Tracks">Pistas</Text>
+    <Text id="Close">Cerrar</Text>
+    <Text id="Unreadable">No se pudo reproducir la pista.</Text>
+    <Text id="Aserai">Aserai</Text>
+    <Text id="Battania">Battanios</Text>
+    <Text id="Empire">Imperio</Text>
+    <Text id="Khuzait">Kuzaitas</Text>
+    <Text id="Sturgia">Sturgianos</Text>
+    <Text id="Vlandia">Vlandia</Text>
+    <Text id="MainTheme">Tema principal</Text>
+    <Text id="MainThemeVariation">Variación del tema principal</Text>
+    <Text id="CampaignTheme">Tema de campaña</Text>
+    <Text id="DramaticTheme">Tema dramático</Text>
+    <Text id="EpicTheme">Tema épico</Text>
+    <Text id="FolkTheme">Tema folclórico</Text>
+    <Text id="NordCampaign">Campaña nórdica</Text>
+    <Text id="Language">Idioma</Text>
+    <Text id="Automatic">Usar el idioma del juego</Text>
+    <Text id="Classical">Música clásica</Text>
+    <Text id="Settings">Ajustes</Text>
+    <Text id="GameMusicOn">Música del juego activada</Text>
+    <Text id="GameMusicOff">Música del juego desactivada</Text>
+    <Text id="GameMusicHintOn">Activada: La música del juego vuelve al pausar o detener la radio.</Text>
+    <Text id="GameMusicHintOff">Desactivada (por defecto): La música del juego sigue en silencio.</Text>
+  </Locale>
+  <Locale id="es-419" name="Español (Latinoamérica)" game="Español (LA)">
+    <Text id="Title">Radio de Bannerlord</Text>
+    <Text id="NoSong">No hay una canción seleccionada</Text>
+    <Text id="NoSongs">No hay canciones en la carpeta de música.</Text>
+    <Text id="All">Todo</Text>
+    <Text id="VanillaSongs">Música del juego</Text>
+    <Text id="PlaylistFolderSuffix"> (carpeta)</Text>
+    <Text id="Play">Reproducir</Text>
+    <Text id="Pause">Pausar</Text>
+    <Text id="Previous">Anterior</Text>
+    <Text id="Next">Siguiente</Text>
+    <Text id="Shuffle">Aleatorio</Text>
+    <Text id="Repeat">Repetir</Text>
+    <Text id="Volume">Volumen</Text>
+    <Text id="OpenFolder">Abrir carpeta</Text>
+    <Text id="Refresh">Actualizar</Text>
+    <Text id="CreateList">Crear lista de reproducción</Text>
+    <Text id="DeleteList">Eliminar lista de reproducción</Text>
+    <Text id="Cancel">Cancelar</Text>
+    <Text id="Create">Crear</Text>
+    <Text id="ListName">Nombre de la lista de reproducción</Text>
+    <Text id="GamePaused">Juego en pausa</Text>
+    <Text id="DeleteQuestion">¿Seguro que quieres eliminar la lista de reproducción «{0}»? Tus archivos de música permanecerán en tu computadora.</Text>
+    <Text id="InvalidName">Ingresa un nombre de carpeta válido (máximo 48 caracteres).</Text>
+    <Text id="DuplicateName">Ya existe una lista de reproducción con ese nombre.</Text>
+    <Text id="PlaylistError">No se pudo actualizar la lista de reproducción.</Text>
+    <Text id="Tracks">Canciones</Text>
+    <Text id="Close">Cerrar</Text>
+    <Text id="Unreadable">No se pudo reproducir la canción.</Text>
+    <Text id="Aserai">Aserai</Text>
+    <Text id="Battania">Batanios</Text>
+    <Text id="Empire">Imperio</Text>
+    <Text id="Khuzait">Kuzaitas</Text>
+    <Text id="Sturgia">Esturgios</Text>
+    <Text id="Vlandia">Vlandianos</Text>
+    <Text id="MainTheme">Tema principal</Text>
+    <Text id="MainThemeVariation">Variación del tema principal</Text>
+    <Text id="CampaignTheme">Tema de campaña</Text>
+    <Text id="DramaticTheme">Tema dramático</Text>
+    <Text id="EpicTheme">Tema épico</Text>
+    <Text id="FolkTheme">Tema folclórico</Text>
+    <Text id="NordCampaign">Campaña nórdica</Text>
+    <Text id="Language">Idioma</Text>
+    <Text id="Automatic">Seguir el idioma del juego</Text>
+    <Text id="Classical">Música clásica</Text>
+    <Text id="Settings">Ajustes</Text>
+    <Text id="GameMusicOn">Música del juego activada</Text>
+    <Text id="GameMusicOff">Música del juego desactivada</Text>
+    <Text id="GameMusicHintOn">Activada: La música del juego vuelve al pausar o detener la radio.</Text>
+    <Text id="GameMusicHintOff">Desactivada (predeterminada): La música del juego queda en silencio.</Text>
+  </Locale>
+  <Locale id="fr" name="Français" game="Français">
+    <Text id="Title">Radio Bannerlord</Text>
+    <Text id="NoSong">Aucun morceau sélectionné</Text>
+    <Text id="NoSongs">Aucun morceau dans le dossier de musique.</Text>
+    <Text id="All">Tout</Text>
+    <Text id="VanillaSongs">Musiques du jeu</Text>
+    <Text id="PlaylistFolderSuffix"> (dossier)</Text>
+    <Text id="Play">Lire</Text>
+    <Text id="Pause">Pause</Text>
+    <Text id="Previous">Précédent</Text>
+    <Text id="Next">Suivant</Text>
+    <Text id="Shuffle">Aléatoire</Text>
+    <Text id="Repeat">Répéter</Text>
+    <Text id="Volume">Volume</Text>
+    <Text id="OpenFolder">Ouvrir le dossier</Text>
+    <Text id="Refresh">Actualiser</Text>
+    <Text id="CreateList">Créer une liste de lecture</Text>
+    <Text id="DeleteList">Supprimer la liste de lecture</Text>
+    <Text id="Cancel">Annuler</Text>
+    <Text id="Create">Créer</Text>
+    <Text id="ListName">Nom de la liste de lecture</Text>
+    <Text id="GamePaused">Jeu en pause</Text>
+    <Text id="DeleteQuestion">Supprimer la liste de lecture « {0} » ? Vos fichiers audio resteront sur votre ordinateur.</Text>
+    <Text id="InvalidName">Saisissez un nom de dossier valide (48 caractères maximum).</Text>
+    <Text id="DuplicateName">Une liste de lecture porte déjà ce nom.</Text>
+    <Text id="PlaylistError">Impossible de mettre à jour la liste de lecture.</Text>
+    <Text id="Tracks">Morceaux</Text>
+    <Text id="Close">Fermer</Text>
+    <Text id="Unreadable">Impossible de lire ce morceau.</Text>
+    <Text id="Aserai">Aserai</Text>
+    <Text id="Battania">Battania</Text>
+    <Text id="Empire">Empire</Text>
+    <Text id="Khuzait">Kouzait</Text>
+    <Text id="Sturgia">Sturgie</Text>
+    <Text id="Vlandia">Vlandie</Text>
+    <Text id="MainTheme">Thème principal</Text>
+    <Text id="MainThemeVariation">Variation du thème principal</Text>
+    <Text id="CampaignTheme">Thème de campagne</Text>
+    <Text id="DramaticTheme">Thème dramatique</Text>
+    <Text id="EpicTheme">Thème épique</Text>
+    <Text id="FolkTheme">Thème folklorique</Text>
+    <Text id="NordCampaign">Campagne nordique</Text>
+    <Text id="Language">Langue</Text>
+    <Text id="Automatic">Suivre la langue du jeu</Text>
+    <Text id="Classical">Classique</Text>
+    <Text id="Settings">Paramètres</Text>
+    <Text id="GameMusicOn">Musique du jeu activée</Text>
+    <Text id="GameMusicOff">Musique du jeu désactivée</Text>
+    <Text id="GameMusicHintOn">Activée : la musique du jeu reprend quand la radio est en pause ou arrêtée.</Text>
+    <Text id="GameMusicHintOff">Désactivée (par défaut) : la musique du jeu reste muette.</Text>
+  </Locale>
+  <Locale id="id" name="Bahasa Indonesia">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">Belum ada lagu yang dipilih</Text>
+    <Text id="NoSongs">Tidak ada lagu di folder musik.</Text>
+    <Text id="All">Semua</Text>
+    <Text id="VanillaSongs">Musik Bawaan</Text>
+    <Text id="PlaylistFolderSuffix"> (folder)</Text>
+    <Text id="Play">Putar</Text>
+    <Text id="Pause">Jeda</Text>
+    <Text id="Previous">Lagu Sebelumnya</Text>
+    <Text id="Next">Lagu Berikutnya</Text>
+    <Text id="Shuffle">Acak</Text>
+    <Text id="Repeat">Ulangi</Text>
+    <Text id="Volume">Volume</Text>
+    <Text id="OpenFolder">Buka Folder</Text>
+    <Text id="Refresh">Muat Ulang</Text>
+    <Text id="CreateList">Buat Daftar Putar</Text>
+    <Text id="DeleteList">Hapus Daftar Putar</Text>
+    <Text id="Cancel">Batal</Text>
+    <Text id="Create">Buat</Text>
+    <Text id="ListName">Nama daftar putar</Text>
+    <Text id="GamePaused">Permainan dijeda</Text>
+    <Text id="DeleteQuestion">Hapus daftar putar “{0}”? Berkas musik akan tetap tersimpan di komputer Anda.</Text>
+    <Text id="InvalidName">Masukkan nama folder yang valid, maksimal 48 karakter.</Text>
+    <Text id="DuplicateName">Daftar putar dengan nama ini sudah ada.</Text>
+    <Text id="PlaylistError">Daftar putar tidak dapat diperbarui.</Text>
+    <Text id="Tracks">Lagu</Text>
+    <Text id="Close">Tutup</Text>
+    <Text id="Unreadable">Lagu tidak dapat diputar.</Text>
+    <Text id="Aserai">Aserai</Text>
+    <Text id="Battania">Battania</Text>
+    <Text id="Empire">Kekaisaran</Text>
+    <Text id="Khuzait">Khuzait</Text>
+    <Text id="Sturgia">Sturgia</Text>
+    <Text id="Vlandia">Vlandia</Text>
+    <Text id="MainTheme">Tema Utama</Text>
+    <Text id="MainThemeVariation">Variasi Tema Utama</Text>
+    <Text id="CampaignTheme">Tema Kampanye</Text>
+    <Text id="DramaticTheme">Tema Dramatis</Text>
+    <Text id="EpicTheme">Tema Epik</Text>
+    <Text id="FolkTheme">Tema Rakyat</Text>
+    <Text id="NordCampaign">Kampanye Nord</Text>
+    <Text id="Language">Bahasa</Text>
+    <Text id="Automatic">Ikuti bahasa permainan</Text>
+    <Text id="Classical">Klasik</Text>
+    <Text id="Settings">Pengaturan</Text>
+    <Text id="GameMusicOn">Musik game aktif</Text>
+    <Text id="GameMusicOff">Musik game nonaktif</Text>
+    <Text id="GameMusicHintOn">Aktif: Musik game kembali saat radio dijeda atau dihentikan.</Text>
+    <Text id="GameMusicHintOff">Nonaktif (bawaan): Musik game tetap senyap.</Text>
+  </Locale>
+  <Locale id="it" name="Italiano" game="Italiano">
+    <Text id="Title">Radio Bannerlord</Text>
+    <Text id="NoSong">Nessun brano selezionato</Text>
+    <Text id="NoSongs">Nessun brano nella cartella della musica.</Text>
+    <Text id="All">Tutti</Text>
+    <Text id="VanillaSongs">Brani di gioco</Text>
+    <Text id="PlaylistFolderSuffix"> (cartella)</Text>
+    <Text id="Play">Riproduci</Text>
+    <Text id="Pause">Pausa</Text>
+    <Text id="Previous">Precedente</Text>
+    <Text id="Next">Successivo</Text>
+    <Text id="Shuffle">Casuale</Text>
+    <Text id="Repeat">Ripeti</Text>
+    <Text id="Volume">Volume</Text>
+    <Text id="OpenFolder">Apri cartella</Text>
+    <Text id="Refresh">Aggiorna</Text>
+    <Text id="CreateList">Crea playlist</Text>
+    <Text id="DeleteList">Elimina playlist</Text>
+    <Text id="Cancel">Annulla</Text>
+    <Text id="Create">Crea</Text>
+    <Text id="ListName">Nome della playlist</Text>
+    <Text id="GamePaused">Gioco in pausa</Text>
+    <Text id="DeleteQuestion">Vuoi eliminare la playlist «{0}»? I file musicali resteranno sul tuo computer.</Text>
+    <Text id="InvalidName">Inserisci un nome di cartella valido (massimo 48 caratteri).</Text>
+    <Text id="DuplicateName">Esiste già una playlist con questo nome.</Text>
+    <Text id="PlaylistError">Impossibile aggiornare la playlist.</Text>
+    <Text id="Tracks">Brani</Text>
+    <Text id="Close">Chiudi</Text>
+    <Text id="Unreadable">Impossibile riprodurre il brano.</Text>
+    <Text id="Aserai">Aserai</Text>
+    <Text id="Battania">Battaniani</Text>
+    <Text id="Empire">Impero</Text>
+    <Text id="Khuzait">Kuzaiti</Text>
+    <Text id="Sturgia">Sturgiani</Text>
+    <Text id="Vlandia">Vlandiani</Text>
+    <Text id="MainTheme">Tema principale</Text>
+    <Text id="MainThemeVariation">Variazione del tema principale</Text>
+    <Text id="CampaignTheme">Tema della campagna</Text>
+    <Text id="DramaticTheme">Tema drammatico</Text>
+    <Text id="EpicTheme">Tema epico</Text>
+    <Text id="FolkTheme">Tema popolare</Text>
+    <Text id="NordCampaign">Campagna nordica</Text>
+    <Text id="Language">Lingua</Text>
+    <Text id="Automatic">Segui la lingua del gioco</Text>
+    <Text id="Classical">Musica classica</Text>
+    <Text id="Settings">Impostazioni</Text>
+    <Text id="GameMusicOn">Musica di gioco attiva</Text>
+    <Text id="GameMusicOff">Musica di gioco disattivata</Text>
+    <Text id="GameMusicHintOn">Attiva: La musica del gioco riprende quando metti in pausa o fermi la radio.</Text>
+    <Text id="GameMusicHintOff">Disattivata (predefinita): La musica del gioco resta muta.</Text>
+  </Locale>
+  <Locale id="ja" name="日本語" game="日本語">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">トラックが選択されていません</Text>
+    <Text id="NoSongs">音楽フォルダーにトラックがありません。</Text>
+    <Text id="All">すべて</Text>
+    <Text id="VanillaSongs">バニラ楽曲</Text>
+    <Text id="PlaylistFolderSuffix"> (フォルダー)</Text>
+    <Text id="Play">再生</Text>
+    <Text id="Pause">一時停止</Text>
+    <Text id="Previous">前の曲</Text>
+    <Text id="Next">次の曲</Text>
+    <Text id="Shuffle">シャッフル</Text>
+    <Text id="Repeat">リピート</Text>
+    <Text id="Volume">音量</Text>
+    <Text id="OpenFolder">フォルダーを開く</Text>
+    <Text id="Refresh">更新</Text>
+    <Text id="CreateList">プレイリストを作成</Text>
+    <Text id="DeleteList">プレイリストを削除</Text>
+    <Text id="Cancel">キャンセル</Text>
+    <Text id="Create">作成</Text>
+    <Text id="ListName">プレイリスト名</Text>
+    <Text id="GamePaused">ゲームを一時停止しました</Text>
+    <Text id="DeleteQuestion">プレイリスト「{0}」を削除しますか？音楽ファイルはパソコンに残ります。</Text>
+    <Text id="InvalidName">有効なフォルダー名を入力してください（48文字以内）。</Text>
+    <Text id="DuplicateName">同じ名前のプレイリストがすでにあります。</Text>
+    <Text id="PlaylistError">プレイリストを更新できませんでした。</Text>
+    <Text id="Tracks">トラック</Text>
+    <Text id="Close">閉じる</Text>
+    <Text id="Unreadable">トラックを再生できませんでした。</Text>
+    <Text id="Aserai">アセライ</Text>
+    <Text id="Battania">バッタニア</Text>
+    <Text id="Empire">帝国</Text>
+    <Text id="Khuzait">クーザイト</Text>
+    <Text id="Sturgia">スタルジア</Text>
+    <Text id="Vlandia">ヴランディア</Text>
+    <Text id="MainTheme">メインテーマ</Text>
+    <Text id="MainThemeVariation">メインテーマ（別バージョン）</Text>
+    <Text id="CampaignTheme">キャンペーンテーマ</Text>
+    <Text id="DramaticTheme">ドラマチックテーマ</Text>
+    <Text id="EpicTheme">壮大なテーマ</Text>
+    <Text id="FolkTheme">民俗音楽のテーマ</Text>
+    <Text id="NordCampaign">ノルドのキャンペーンテーマ</Text>
+    <Text id="Language">言語</Text>
+    <Text id="Automatic">ゲームの言語に合わせる</Text>
+    <Text id="Classical">クラシック</Text>
+    <Text id="Settings">設定</Text>
+    <Text id="GameMusicOn">ゲーム音楽オン</Text>
+    <Text id="GameMusicOff">ゲーム音楽オフ</Text>
+    <Text id="GameMusicHintOn">オン：ラジオを一時停止または停止すると、ゲーム音楽が再開します。</Text>
+    <Text id="GameMusicHintOff">オフ（初期設定）：ゲーム音楽は再生されません。</Text>
+  </Locale>
+  <Locale id="ko" name="한국어" game="한국어">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">선택된 트랙이 없습니다</Text>
+    <Text id="NoSongs">음악 폴더에 트랙이 없습니다.</Text>
+    <Text id="All">전체</Text>
+    <Text id="VanillaSongs">기본 게임 음악</Text>
+    <Text id="PlaylistFolderSuffix"> (폴더)</Text>
+    <Text id="Play">재생</Text>
+    <Text id="Pause">일시 정지</Text>
+    <Text id="Previous">이전 곡</Text>
+    <Text id="Next">다음 곡</Text>
+    <Text id="Shuffle">무작위 재생</Text>
+    <Text id="Repeat">반복</Text>
+    <Text id="Volume">음량</Text>
+    <Text id="OpenFolder">폴더 열기</Text>
+    <Text id="Refresh">새로고침</Text>
+    <Text id="CreateList">재생 목록 만들기</Text>
+    <Text id="DeleteList">재생 목록 삭제</Text>
+    <Text id="Cancel">취소</Text>
+    <Text id="Create">만들기</Text>
+    <Text id="ListName">재생 목록 이름</Text>
+    <Text id="GamePaused">게임 일시 정지됨</Text>
+    <Text id="DeleteQuestion">“{0}” 재생 목록을 삭제할까요? 음악 파일은 그대로 보존됩니다.</Text>
+    <Text id="InvalidName">올바른 폴더 이름을 입력하세요. 최대 48자입니다.</Text>
+    <Text id="DuplicateName">같은 이름의 재생 목록이 이미 있습니다.</Text>
+    <Text id="PlaylistError">재생 목록을 업데이트할 수 없습니다.</Text>
+    <Text id="Tracks">트랙</Text>
+    <Text id="Close">닫기</Text>
+    <Text id="Unreadable">트랙을 재생할 수 없습니다.</Text>
+    <Text id="Aserai">아세라이</Text>
+    <Text id="Battania">바타니아</Text>
+    <Text id="Empire">제국</Text>
+    <Text id="Khuzait">쿠자이트</Text>
+    <Text id="Sturgia">스투르지아</Text>
+    <Text id="Vlandia">블란디아</Text>
+    <Text id="MainTheme">메인 테마</Text>
+    <Text id="MainThemeVariation">메인 테마 변주</Text>
+    <Text id="CampaignTheme">캠페인 테마</Text>
+    <Text id="DramaticTheme">극적인 테마</Text>
+    <Text id="EpicTheme">웅장한 테마</Text>
+    <Text id="FolkTheme">민속 테마</Text>
+    <Text id="NordCampaign">노르드 캠페인</Text>
+    <Text id="Language">언어</Text>
+    <Text id="Automatic">게임 언어에 맞춤</Text>
+    <Text id="Classical">클래식</Text>
+    <Text id="Settings">설정</Text>
+    <Text id="GameMusicOn">게임 음악 켜기</Text>
+    <Text id="GameMusicOff">게임 음악 끄기</Text>
+    <Text id="GameMusicHintOn">켜기: 라디오를 멈추거나 일시 정지하면 게임 음악이 다시 재생됩니다.</Text>
+    <Text id="GameMusicHintOff">끄기(기본값): 게임 음악은 재생되지 않습니다.</Text>
+  </Locale>
+  <Locale id="nb" name="Norsk bokmål">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">Ingen sang valgt</Text>
+    <Text id="NoSongs">Ingen sanger i musikkmappen.</Text>
+    <Text id="All">Alle</Text>
+    <Text id="VanillaSongs">Spillmusikk</Text>
+    <Text id="PlaylistFolderSuffix"> (mappe)</Text>
+    <Text id="Play">Spill av</Text>
+    <Text id="Pause">Sett på pause</Text>
+    <Text id="Previous">Forrige</Text>
+    <Text id="Next">Neste</Text>
+    <Text id="Shuffle">Tilfeldig rekkefølge</Text>
+    <Text id="Repeat">Gjenta</Text>
+    <Text id="Volume">Volum</Text>
+    <Text id="OpenFolder">Åpne mappe</Text>
+    <Text id="Refresh">Oppdater</Text>
+    <Text id="CreateList">Opprett spilleliste</Text>
+    <Text id="DeleteList">Slett spilleliste</Text>
+    <Text id="Cancel">Avbryt</Text>
+    <Text id="Create">Opprett</Text>
+    <Text id="ListName">Navn på spilleliste</Text>
+    <Text id="GamePaused">Spillet er satt på pause</Text>
+    <Text id="DeleteQuestion">Vil du slette spillelisten «{0}»? Musikkfilene blir liggende på datamaskinen.</Text>
+    <Text id="InvalidName">Skriv inn et gyldig mappenavn på maks. 48 tegn.</Text>
+    <Text id="DuplicateName">Det finnes allerede en spilleliste med dette navnet.</Text>
+    <Text id="PlaylistError">Kunne ikke oppdatere spillelisten.</Text>
+    <Text id="Tracks">Spor</Text>
+    <Text id="Close">Lukk</Text>
+    <Text id="Unreadable">Kunne ikke spille av sporet.</Text>
+    <Text id="Aserai">Aserai</Text>
+    <Text id="Battania">Battania</Text>
+    <Text id="Empire">Imperiet</Text>
+    <Text id="Khuzait">Khuzait</Text>
+    <Text id="Sturgia">Sturgia</Text>
+    <Text id="Vlandia">Vlandia</Text>
+    <Text id="MainTheme">Hovedtema</Text>
+    <Text id="MainThemeVariation">Variant av hovedtemaet</Text>
+    <Text id="CampaignTheme">Felttogstema</Text>
+    <Text id="DramaticTheme">Dramatisk tema</Text>
+    <Text id="EpicTheme">Episk tema</Text>
+    <Text id="FolkTheme">Folkemusikktema</Text>
+    <Text id="NordCampaign">Nordisk felttogstema</Text>
+    <Text id="Language">Språk</Text>
+    <Text id="Automatic">Følg spillspråket</Text>
+    <Text id="Classical">Klassisk</Text>
+    <Text id="Settings">Innstillinger</Text>
+    <Text id="GameMusicOn">Spillmusikk på</Text>
+    <Text id="GameMusicOff">Spillmusikk av</Text>
+    <Text id="GameMusicHintOn">På: Spillmusikken kommer tilbake når radioen settes på pause eller stoppes.</Text>
+    <Text id="GameMusicHintOff">Av (standard): Spillmusikken forblir av.</Text>
+  </Locale>
+  <Locale id="nl" name="Nederlands">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">Geen nummer geselecteerd</Text>
+    <Text id="NoSongs">Geen nummers in de muziekmap.</Text>
+    <Text id="All">Alles</Text>
+    <Text id="VanillaSongs">Spelmuziek</Text>
+    <Text id="PlaylistFolderSuffix"> (map)</Text>
+    <Text id="Play">Afspelen</Text>
+    <Text id="Pause">Pauzeren</Text>
+    <Text id="Previous">Vorige</Text>
+    <Text id="Next">Volgende</Text>
+    <Text id="Shuffle">Willekeurig</Text>
+    <Text id="Repeat">Herhalen</Text>
+    <Text id="Volume">Volume</Text>
+    <Text id="OpenFolder">Map openen</Text>
+    <Text id="Refresh">Vernieuwen</Text>
+    <Text id="CreateList">Afspeellijst maken</Text>
+    <Text id="DeleteList">Afspeellijst verwijderen</Text>
+    <Text id="Cancel">Annuleren</Text>
+    <Text id="Create">Maken</Text>
+    <Text id="ListName">Naam van afspeellijst</Text>
+    <Text id="GamePaused">Spel gepauzeerd</Text>
+    <Text id="DeleteQuestion">Afspeellijst „{0}” verwijderen? De muziekbestanden blijven op je computer staan.</Text>
+    <Text id="InvalidName">Voer een geldige mapnaam in (maximaal 48 tekens).</Text>
+    <Text id="DuplicateName">Er bestaat al een afspeellijst met deze naam.</Text>
+    <Text id="PlaylistError">De afspeellijst kon niet worden bijgewerkt.</Text>
+    <Text id="Tracks">Nummers</Text>
+    <Text id="Close">Sluiten</Text>
+    <Text id="Unreadable">Het nummer kon niet worden afgespeeld.</Text>
+    <Text id="Aserai">Aserai</Text>
+    <Text id="Battania">Battania</Text>
+    <Text id="Empire">Rijk</Text>
+    <Text id="Khuzait">Khuzait</Text>
+    <Text id="Sturgia">Sturgia</Text>
+    <Text id="Vlandia">Vlandia</Text>
+    <Text id="MainTheme">Hoofdthema</Text>
+    <Text id="MainThemeVariation">Variatie op het hoofdthema</Text>
+    <Text id="CampaignTheme">Campagnethema</Text>
+    <Text id="DramaticTheme">Dramatisch thema</Text>
+    <Text id="EpicTheme">Episch thema</Text>
+    <Text id="FolkTheme">Volksthema</Text>
+    <Text id="NordCampaign">Nordse campagne</Text>
+    <Text id="Language">Taal</Text>
+    <Text id="Automatic">Speltaal volgen</Text>
+    <Text id="Classical">Klassiek</Text>
+    <Text id="Settings">Instellingen</Text>
+    <Text id="GameMusicOn">Spelmuziek aan</Text>
+    <Text id="GameMusicOff">Spelmuziek uit</Text>
+    <Text id="GameMusicHintOn">Aan: De spelmuziek hervat wanneer je de radio pauzeert of stopt.</Text>
+    <Text id="GameMusicHintOff">Uit (standaard): De spelmuziek blijft stil.</Text>
+  </Locale>
+  <Locale id="pl" name="Polski" game="Polski">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">Nie wybrano utworu</Text>
+    <Text id="NoSongs">Brak utworów w folderze z muzyką.</Text>
+    <Text id="All">Wszystkie</Text>
+    <Text id="VanillaSongs">Utwory z gry</Text>
+    <Text id="PlaylistFolderSuffix"> (folder)</Text>
+    <Text id="Play">Odtwórz</Text>
+    <Text id="Pause">Pauza</Text>
+    <Text id="Previous">Poprzedni</Text>
+    <Text id="Next">Następny</Text>
+    <Text id="Shuffle">Losowo</Text>
+    <Text id="Repeat">Powtarzaj</Text>
+    <Text id="Volume">Głośność</Text>
+    <Text id="OpenFolder">Otwórz folder</Text>
+    <Text id="Refresh">Odśwież</Text>
+    <Text id="CreateList">Utwórz playlistę</Text>
+    <Text id="DeleteList">Usuń playlistę</Text>
+    <Text id="Cancel">Anuluj</Text>
+    <Text id="Create">Utwórz</Text>
+    <Text id="ListName">Nazwa playlisty</Text>
+    <Text id="GamePaused">Gra wstrzymana</Text>
+    <Text id="DeleteQuestion">Czy na pewno chcesz usunąć playlistę „{0}”? Pliki z muzyką pozostaną na komputerze.</Text>
+    <Text id="InvalidName">Wpisz prawidłową nazwę folderu (maksymalnie 48 znaków).</Text>
+    <Text id="DuplicateName">Playlista o tej nazwie już istnieje.</Text>
+    <Text id="PlaylistError">Nie udało się zaktualizować playlisty.</Text>
+    <Text id="Tracks">Utwory</Text>
+    <Text id="Close">Zamknij</Text>
+    <Text id="Unreadable">Nie udało się odtworzyć utworu.</Text>
+    <Text id="Aserai">Aserai</Text>
+    <Text id="Battania">Battania</Text>
+    <Text id="Empire">Imperium</Text>
+    <Text id="Khuzait">Kuzajci</Text>
+    <Text id="Sturgia">Sturgia</Text>
+    <Text id="Vlandia">Vlandia</Text>
+    <Text id="MainTheme">Motyw główny</Text>
+    <Text id="MainThemeVariation">Wariant motywu głównego</Text>
+    <Text id="CampaignTheme">Motyw kampanii</Text>
+    <Text id="DramaticTheme">Motyw dramatyczny</Text>
+    <Text id="EpicTheme">Motyw epicki</Text>
+    <Text id="FolkTheme">Motyw ludowy</Text>
+    <Text id="NordCampaign">Kampania Nordów</Text>
+    <Text id="Language">Język</Text>
+    <Text id="Automatic">Język gry</Text>
+    <Text id="Classical">Klasyczna</Text>
+    <Text id="Settings">Ustawienia</Text>
+    <Text id="GameMusicOn">Muzyka gry włączona</Text>
+    <Text id="GameMusicOff">Muzyka gry wyłączona</Text>
+    <Text id="GameMusicHintOn">Włączona: Muzyka gry wraca po wstrzymaniu lub zatrzymaniu radia.</Text>
+    <Text id="GameMusicHintOff">Wyłączona (domyślnie): Muzyka gry pozostaje wyciszona.</Text>
+  </Locale>
+  <Locale id="pt-BR" name="Português (Brasil)" game="Português (BR)">
+    <Text id="Title">Rádio de Bannerlord</Text>
+    <Text id="NoSong">Nenhuma faixa selecionada</Text>
+    <Text id="NoSongs">Nenhuma faixa na pasta de músicas.</Text>
+    <Text id="All">Todas</Text>
+    <Text id="VanillaSongs">Músicas do jogo</Text>
+    <Text id="PlaylistFolderSuffix"> (pasta)</Text>
+    <Text id="Play">Reproduzir</Text>
+    <Text id="Pause">Pausar</Text>
+    <Text id="Previous">Anterior</Text>
+    <Text id="Next">Próxima</Text>
+    <Text id="Shuffle">Aleatório</Text>
+    <Text id="Repeat">Repetir</Text>
+    <Text id="Volume">Volume</Text>
+    <Text id="OpenFolder">Abrir pasta</Text>
+    <Text id="Refresh">Atualizar</Text>
+    <Text id="CreateList">Criar lista de reprodução</Text>
+    <Text id="DeleteList">Excluir lista de reprodução</Text>
+    <Text id="Cancel">Cancelar</Text>
+    <Text id="Create">Criar</Text>
+    <Text id="ListName">Nome da lista de reprodução</Text>
+    <Text id="GamePaused">Jogo pausado</Text>
+    <Text id="DeleteQuestion">Quer mesmo excluir a lista de reprodução “{0}”? Seus arquivos de música continuarão no seu computador.</Text>
+    <Text id="InvalidName">Digite um nome de pasta válido (máximo de 48 caracteres).</Text>
+    <Text id="DuplicateName">Já existe uma lista de reprodução com esse nome.</Text>
+    <Text id="PlaylistError">Não foi possível atualizar a lista de reprodução.</Text>
+    <Text id="Tracks">Faixas</Text>
+    <Text id="Close">Fechar</Text>
+    <Text id="Unreadable">Não foi possível reproduzir a faixa.</Text>
+    <Text id="Aserai">Aserai</Text>
+    <Text id="Battania">Batanianos</Text>
+    <Text id="Empire">Império</Text>
+    <Text id="Khuzait">Kuzaitas</Text>
+    <Text id="Sturgia">Sturgianos</Text>
+    <Text id="Vlandia">Vlandianos</Text>
+    <Text id="MainTheme">Tema principal</Text>
+    <Text id="MainThemeVariation">Variação do tema principal</Text>
+    <Text id="CampaignTheme">Tema da campanha</Text>
+    <Text id="DramaticTheme">Tema dramático</Text>
+    <Text id="EpicTheme">Tema épico</Text>
+    <Text id="FolkTheme">Tema folclórico</Text>
+    <Text id="NordCampaign">Campanha nórdica</Text>
+    <Text id="Language">Idioma</Text>
+    <Text id="Automatic">Seguir o idioma do jogo</Text>
+    <Text id="Classical">Música clássica</Text>
+    <Text id="Settings">Configurações</Text>
+    <Text id="GameMusicOn">Música do jogo ligada</Text>
+    <Text id="GameMusicOff">Música do jogo desligada</Text>
+    <Text id="GameMusicHintOn">Ligada: A música do jogo volta quando o rádio é pausado ou parado.</Text>
+    <Text id="GameMusicHintOff">Desligada (padrão): A música do jogo continua silenciada.</Text>
+  </Locale>
+  <Locale id="ru" name="Русский" game="Русский">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">Трек не выбран</Text>
+    <Text id="NoSongs">В папке с музыкой нет треков.</Text>
+    <Text id="All">Все</Text>
+    <Text id="VanillaSongs">Музыка из игры</Text>
+    <Text id="PlaylistFolderSuffix"> (папка)</Text>
+    <Text id="Play">Воспроизвести</Text>
+    <Text id="Pause">Пауза</Text>
+    <Text id="Previous">Предыдущий</Text>
+    <Text id="Next">Следующий</Text>
+    <Text id="Shuffle">Перемешать</Text>
+    <Text id="Repeat">Повтор</Text>
+    <Text id="Volume">Громкость</Text>
+    <Text id="OpenFolder">Открыть папку</Text>
+    <Text id="Refresh">Обновить</Text>
+    <Text id="CreateList">Создать плейлист</Text>
+    <Text id="DeleteList">Удалить плейлист</Text>
+    <Text id="Cancel">Отмена</Text>
+    <Text id="Create">Создать</Text>
+    <Text id="ListName">Название плейлиста</Text>
+    <Text id="GamePaused">Игра приостановлена</Text>
+    <Text id="DeleteQuestion">Удалить плейлист «{0}»? Файлы с музыкой останутся на компьютере.</Text>
+    <Text id="InvalidName">Введите допустимое имя папки (не более 48 символов).</Text>
+    <Text id="DuplicateName">Плейлист с таким названием уже существует.</Text>
+    <Text id="PlaylistError">Не удалось обновить плейлист.</Text>
+    <Text id="Tracks">Треки</Text>
+    <Text id="Close">Закрыть</Text>
+    <Text id="Unreadable">Не удалось воспроизвести трек.</Text>
+    <Text id="Aserai">ассераи</Text>
+    <Text id="Battania">баттани</Text>
+    <Text id="Empire">Империя</Text>
+    <Text id="Khuzait">кузайты</Text>
+    <Text id="Sturgia">стургийцы</Text>
+    <Text id="Vlandia">вландийцы</Text>
+    <Text id="MainTheme">Главная тема</Text>
+    <Text id="MainThemeVariation">Вариация главной темы</Text>
+    <Text id="CampaignTheme">Тема кампании</Text>
+    <Text id="DramaticTheme">Драматическая тема</Text>
+    <Text id="EpicTheme">Эпическая тема</Text>
+    <Text id="FolkTheme">Народная тема</Text>
+    <Text id="NordCampaign">Кампания нордов</Text>
+    <Text id="Language">Язык</Text>
+    <Text id="Automatic">Язык игры</Text>
+    <Text id="Classical">Классическая</Text>
+    <Text id="Settings">Настройки</Text>
+    <Text id="GameMusicOn">Музыка игры включена</Text>
+    <Text id="GameMusicOff">Музыка игры выключена</Text>
+    <Text id="GameMusicHintOn">Вкл.: Музыка игры возобновляется при паузе или остановке радио.</Text>
+    <Text id="GameMusicHintOff">Выкл. (по умолчанию): Музыка игры остаётся выключенной.</Text>
+  </Locale>
+  <Locale id="sv" name="Svenska">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">Inget spår har valts</Text>
+    <Text id="NoSongs">Det finns inga spår i musikmappen.</Text>
+    <Text id="All">Alla</Text>
+    <Text id="VanillaSongs">Spelmusik</Text>
+    <Text id="PlaylistFolderSuffix"> (mapp)</Text>
+    <Text id="Play">Spela</Text>
+    <Text id="Pause">Pausa</Text>
+    <Text id="Previous">Föregående</Text>
+    <Text id="Next">Nästa</Text>
+    <Text id="Shuffle">Blanda</Text>
+    <Text id="Repeat">Upprepa</Text>
+    <Text id="Volume">Volym</Text>
+    <Text id="OpenFolder">Öppna mapp</Text>
+    <Text id="Refresh">Uppdatera</Text>
+    <Text id="CreateList">Skapa spellista</Text>
+    <Text id="DeleteList">Ta bort spellista</Text>
+    <Text id="Cancel">Avbryt</Text>
+    <Text id="Create">Skapa</Text>
+    <Text id="ListName">Spellistans namn</Text>
+    <Text id="GamePaused">Spelet är pausat</Text>
+    <Text id="DeleteQuestion">Vill du ta bort spellistan ”{0}”? Musikfilerna finns kvar på datorn.</Text>
+    <Text id="InvalidName">Ange ett giltigt mappnamn (högst 48 tecken).</Text>
+    <Text id="DuplicateName">Det finns redan en spellista med det här namnet.</Text>
+    <Text id="PlaylistError">Spellistan kunde inte uppdateras.</Text>
+    <Text id="Tracks">Spår</Text>
+    <Text id="Close">Stäng</Text>
+    <Text id="Unreadable">Spåret kunde inte spelas upp.</Text>
+    <Text id="Aserai">Aserai</Text>
+    <Text id="Battania">Battania</Text>
+    <Text id="Empire">Imperiet</Text>
+    <Text id="Khuzait">Khuzait</Text>
+    <Text id="Sturgia">Sturgia</Text>
+    <Text id="Vlandia">Vlandia</Text>
+    <Text id="MainTheme">Huvudtema</Text>
+    <Text id="MainThemeVariation">Variation på huvudtemat</Text>
+    <Text id="CampaignTheme">Kampanjtema</Text>
+    <Text id="DramaticTheme">Dramatiskt tema</Text>
+    <Text id="EpicTheme">Episkt tema</Text>
+    <Text id="FolkTheme">Folkmusiktema</Text>
+    <Text id="NordCampaign">Nordkampanj</Text>
+    <Text id="Language">Språk</Text>
+    <Text id="Automatic">Följ spelets språk</Text>
+    <Text id="Classical">Klassiskt</Text>
+    <Text id="Settings">Inställningar</Text>
+    <Text id="GameMusicOn">Spelmusik på</Text>
+    <Text id="GameMusicOff">Spelmusik av</Text>
+    <Text id="GameMusicHintOn">På: Spelmusiken återupptas när radion pausas eller stängs av.</Text>
+    <Text id="GameMusicHintOff">Av (standard): Spelmusiken förblir tyst.</Text>
+  </Locale>
+  <Locale id="uk" name="Українська">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">Трек не вибрано</Text>
+    <Text id="NoSongs">У теці з музикою немає треків.</Text>
+    <Text id="All">Усі</Text>
+    <Text id="VanillaSongs">Музика з гри</Text>
+    <Text id="PlaylistFolderSuffix"> (тека)</Text>
+    <Text id="Play">Відтворити</Text>
+    <Text id="Pause">Пауза</Text>
+    <Text id="Previous">Попередній</Text>
+    <Text id="Next">Наступний</Text>
+    <Text id="Shuffle">Перемішати</Text>
+    <Text id="Repeat">Повтор</Text>
+    <Text id="Volume">Гучність</Text>
+    <Text id="OpenFolder">Відкрити теку</Text>
+    <Text id="Refresh">Оновити</Text>
+    <Text id="CreateList">Створити список відтворення</Text>
+    <Text id="DeleteList">Видалити список відтворення</Text>
+    <Text id="Cancel">Скасувати</Text>
+    <Text id="Create">Створити</Text>
+    <Text id="ListName">Назва списку відтворення</Text>
+    <Text id="GamePaused">Гру призупинено</Text>
+    <Text id="DeleteQuestion">Видалити список відтворення «{0}»? Файли з музикою залишаться на комп’ютері.</Text>
+    <Text id="InvalidName">Введіть коректну назву теки (не більше 48 символів).</Text>
+    <Text id="DuplicateName">Список відтворення з такою назвою вже існує.</Text>
+    <Text id="PlaylistError">Не вдалося оновити список відтворення.</Text>
+    <Text id="Tracks">Треки</Text>
+    <Text id="Close">Закрити</Text>
+    <Text id="Unreadable">Не вдалося відтворити трек.</Text>
+    <Text id="Aserai">асераї</Text>
+    <Text id="Battania">баттанійці</Text>
+    <Text id="Empire">Імперія</Text>
+    <Text id="Khuzait">кузайти</Text>
+    <Text id="Sturgia">стургійці</Text>
+    <Text id="Vlandia">вландійці</Text>
+    <Text id="MainTheme">Головна тема</Text>
+    <Text id="MainThemeVariation">Варіація головної теми</Text>
+    <Text id="CampaignTheme">Тема кампанії</Text>
+    <Text id="DramaticTheme">Драматична тема</Text>
+    <Text id="EpicTheme">Епічна тема</Text>
+    <Text id="FolkTheme">Народна тема</Text>
+    <Text id="NordCampaign">Кампанія нордів</Text>
+    <Text id="Language">Мова</Text>
+    <Text id="Automatic">Мова гри</Text>
+    <Text id="Classical">Класична</Text>
+    <Text id="Settings">Налаштування</Text>
+    <Text id="GameMusicOn">Музика гри увімкнена</Text>
+    <Text id="GameMusicOff">Музика гри вимкнена</Text>
+    <Text id="GameMusicHintOn">Увімкнено: Музика гри відновлюється, коли радіо призупинено або зупинено.</Text>
+    <Text id="GameMusicHintOff">Вимкнено (типово): Музика гри залишається вимкненою.</Text>
+  </Locale>
+  <Locale id="zh-Hans" name="简体中文" game="简体中文">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">未选择曲目</Text>
+    <Text id="NoSongs">音乐文件夹中没有曲目。</Text>
+    <Text id="All">全部</Text>
+    <Text id="VanillaSongs">原版音乐</Text>
+    <Text id="PlaylistFolderSuffix">（文件夹）</Text>
+    <Text id="Play">播放</Text>
+    <Text id="Pause">暂停</Text>
+    <Text id="Previous">上一首</Text>
+    <Text id="Next">下一首</Text>
+    <Text id="Shuffle">随机播放</Text>
+    <Text id="Repeat">循环播放</Text>
+    <Text id="Volume">音量</Text>
+    <Text id="OpenFolder">打开文件夹</Text>
+    <Text id="Refresh">刷新</Text>
+    <Text id="CreateList">创建播放列表</Text>
+    <Text id="DeleteList">删除播放列表</Text>
+    <Text id="Cancel">取消</Text>
+    <Text id="Create">创建</Text>
+    <Text id="ListName">播放列表名称</Text>
+    <Text id="GamePaused">游戏已暂停</Text>
+    <Text id="DeleteQuestion">确定删除播放列表“{0}”吗？音乐文件仍会保留在电脑上。</Text>
+    <Text id="InvalidName">请输入有效的文件夹名称，最多 48 个字符。</Text>
+    <Text id="DuplicateName">已存在同名播放列表。</Text>
+    <Text id="PlaylistError">无法更新播放列表。</Text>
+    <Text id="Tracks">曲目</Text>
+    <Text id="Close">关闭</Text>
+    <Text id="Unreadable">无法播放该曲目。</Text>
+    <Text id="Aserai">阿塞莱</Text>
+    <Text id="Battania">巴旦尼亚</Text>
+    <Text id="Empire">帝国</Text>
+    <Text id="Khuzait">库赛特</Text>
+    <Text id="Sturgia">斯特吉亚</Text>
+    <Text id="Vlandia">瓦兰迪亚</Text>
+    <Text id="MainTheme">主旋律</Text>
+    <Text id="MainThemeVariation">主旋律变奏</Text>
+    <Text id="CampaignTheme">战役主题</Text>
+    <Text id="DramaticTheme">戏剧主题</Text>
+    <Text id="EpicTheme">史诗主题</Text>
+    <Text id="FolkTheme">民谣主题</Text>
+    <Text id="NordCampaign">诺德战役主题</Text>
+    <Text id="Language">语言</Text>
+    <Text id="Automatic">跟随游戏语言</Text>
+    <Text id="Classical">古典音乐</Text>
+    <Text id="Settings">设置</Text>
+    <Text id="GameMusicOn">游戏音乐开启</Text>
+    <Text id="GameMusicOff">游戏音乐关闭</Text>
+    <Text id="GameMusicHintOn">开启：暂停或停止电台时，游戏音乐会恢复播放。</Text>
+    <Text id="GameMusicHintOff">关闭（默认）：游戏音乐保持静音。</Text>
+  </Locale>
+  <Locale id="zh-Hant" name="繁體中文" game="繁體中文">
+    <Text id="Title">Bannerlord Radio</Text>
+    <Text id="NoSong">尚未選擇曲目</Text>
+    <Text id="NoSongs">音樂資料夾中沒有曲目。</Text>
+    <Text id="All">全部</Text>
+    <Text id="VanillaSongs">原版音樂</Text>
+    <Text id="PlaylistFolderSuffix">（資料夾）</Text>
+    <Text id="Play">播放</Text>
+    <Text id="Pause">暫停</Text>
+    <Text id="Previous">上一首</Text>
+    <Text id="Next">下一首</Text>
+    <Text id="Shuffle">隨機播放</Text>
+    <Text id="Repeat">循環播放</Text>
+    <Text id="Volume">音量</Text>
+    <Text id="OpenFolder">開啟資料夾</Text>
+    <Text id="Refresh">重新整理</Text>
+    <Text id="CreateList">建立播放清單</Text>
+    <Text id="DeleteList">刪除播放清單</Text>
+    <Text id="Cancel">取消</Text>
+    <Text id="Create">建立</Text>
+    <Text id="ListName">播放清單名稱</Text>
+    <Text id="GamePaused">遊戲已暫停</Text>
+    <Text id="DeleteQuestion">確定要刪除播放清單「{0}」嗎？音樂檔案仍會保留在電腦上。</Text>
+    <Text id="InvalidName">請輸入有效的資料夾名稱，最多 48 個字元。</Text>
+    <Text id="DuplicateName">已存在相同名稱的播放清單。</Text>
+    <Text id="PlaylistError">無法更新播放清單。</Text>
+    <Text id="Tracks">曲目</Text>
+    <Text id="Close">關閉</Text>
+    <Text id="Unreadable">無法播放此曲目。</Text>
+    <Text id="Aserai">阿塞萊</Text>
+    <Text id="Battania">巴旦尼亞</Text>
+    <Text id="Empire">帝國</Text>
+    <Text id="Khuzait">庫賽特</Text>
+    <Text id="Sturgia">斯圖吉亞</Text>
+    <Text id="Vlandia">瓦蘭迪亞</Text>
+    <Text id="MainTheme">主旋律</Text>
+    <Text id="MainThemeVariation">主旋律變奏</Text>
+    <Text id="CampaignTheme">戰役主題</Text>
+    <Text id="DramaticTheme">戲劇主題</Text>
+    <Text id="EpicTheme">史詩主題</Text>
+    <Text id="FolkTheme">民謠主題</Text>
+    <Text id="NordCampaign">諾德戰役主題</Text>
+    <Text id="Language">語言</Text>
+    <Text id="Automatic">依照遊戲語言</Text>
+    <Text id="Classical">古典音樂</Text>
+    <Text id="Settings">設定</Text>
+    <Text id="GameMusicOn">遊戲音樂開啟</Text>
+    <Text id="GameMusicOff">遊戲音樂關閉</Text>
+    <Text id="GameMusicHintOn">開啟：暫停或停止電台時，遊戲音樂會恢復播放。</Text>
+    <Text id="GameMusicHintOff">關閉（預設）：遊戲音樂保持靜音。</Text>
+  </Locale>
+  <!-- Country names from Unicode CLDR (Unicode License v3, https://www.unicode.org/license.txt). -->
+  <Countries>
+    <Country code="AD" en="Andorra" tr="Andorra" />
+    <Country code="AE" en="United Arab Emirates" tr="Birleşik Arap Emirlikleri" />
+    <Country code="AF" en="Afghanistan" tr="Afganistan" />
+    <Country code="AG" en="Antigua &amp; Barbuda" tr="Antigua ve Barbuda" />
+    <Country code="AI" en="Anguilla" tr="Anguilla" />
+    <Country code="AL" en="Albania" tr="Arnavutluk" />
+    <Country code="AM" en="Armenia" tr="Ermenistan" />
+    <Country code="AO" en="Angola" tr="Angola" />
+    <Country code="AQ" en="Antarctica" tr="Antarktika" />
+    <Country code="AR" en="Argentina" tr="Arjantin" />
+    <Country code="AS" en="American Samoa" tr="Amerikan Samoası" />
+    <Country code="AT" en="Austria" tr="Avusturya" />
+    <Country code="AU" en="Australia" tr="Avustralya" />
+    <Country code="AW" en="Aruba" tr="Aruba" />
+    <Country code="AX" en="Åland Islands" tr="Åland Adaları" />
+    <Country code="AZ" en="Azerbaijan" tr="Azerbaycan" />
+    <Country code="BA" en="Bosnia &amp; Herzegovina" tr="Bosna-Hersek" />
+    <Country code="BB" en="Barbados" tr="Barbados" />
+    <Country code="BD" en="Bangladesh" tr="Bangladeş" />
+    <Country code="BE" en="Belgium" tr="Belçika" />
+    <Country code="BF" en="Burkina Faso" tr="Burkina Faso" />
+    <Country code="BG" en="Bulgaria" tr="Bulgaristan" />
+    <Country code="BH" en="Bahrain" tr="Bahreyn" />
+    <Country code="BI" en="Burundi" tr="Burundi" />
+    <Country code="BJ" en="Benin" tr="Benin" />
+    <Country code="BL" en="St. Barthélemy" tr="Saint Barthelemy" />
+    <Country code="BM" en="Bermuda" tr="Bermuda" />
+    <Country code="BN" en="Brunei" tr="Brunei" />
+    <Country code="BO" en="Bolivia" tr="Bolivya" />
+    <Country code="BQ" en="Caribbean Netherlands" tr="Karayip Hollandası" />
+    <Country code="BR" en="Brazil" tr="Brezilya" />
+    <Country code="BS" en="Bahamas" tr="Bahamalar" />
+    <Country code="BT" en="Bhutan" tr="Butan" />
+    <Country code="BV" en="Bouvet Island" tr="Bouvet Adası" />
+    <Country code="BW" en="Botswana" tr="Botsvana" />
+    <Country code="BY" en="Belarus" tr="Belarus" />
+    <Country code="BZ" en="Belize" tr="Belize" />
+    <Country code="CA" en="Canada" tr="Kanada" />
+    <Country code="CC" en="Cocos (Keeling) Islands" tr="Cocos (Keeling) Adaları" />
+    <Country code="CD" en="Congo - Kinshasa" tr="Kongo - Kinşasa" />
+    <Country code="CF" en="Central African Republic" tr="Orta Afrika Cumhuriyeti" />
+    <Country code="CG" en="Congo - Brazzaville" tr="Kongo - Brazavil" />
+    <Country code="CH" en="Switzerland" tr="İsviçre" />
+    <Country code="CI" en="Côte d’Ivoire" tr="Côte d’Ivoire" />
+    <Country code="CK" en="Cook Islands" tr="Cook Adaları" />
+    <Country code="CL" en="Chile" tr="Şili" />
+    <Country code="CM" en="Cameroon" tr="Kamerun" />
+    <Country code="CN" en="China" tr="Çin" />
+    <Country code="CO" en="Colombia" tr="Kolombiya" />
+    <Country code="CR" en="Costa Rica" tr="Kosta Rika" />
+    <Country code="CU" en="Cuba" tr="Küba" />
+    <Country code="CV" en="Cape Verde" tr="Cabo Verde" />
+    <Country code="CW" en="Curaçao" tr="Curaçao" />
+    <Country code="CX" en="Christmas Island" tr="Christmas Adası" />
+    <Country code="CY" en="Cyprus" tr="Kıbrıs" />
+    <Country code="CZ" en="Czechia" tr="Çekya" />
+    <Country code="DE" en="Germany" tr="Almanya" />
+    <Country code="DJ" en="Djibouti" tr="Cibuti" />
+    <Country code="DK" en="Denmark" tr="Danimarka" />
+    <Country code="DM" en="Dominica" tr="Dominika" />
+    <Country code="DO" en="Dominican Republic" tr="Dominik Cumhuriyeti" />
+    <Country code="DZ" en="Algeria" tr="Cezayir" />
+    <Country code="EC" en="Ecuador" tr="Ekvador" />
+    <Country code="EE" en="Estonia" tr="Estonya" />
+    <Country code="EG" en="Egypt" tr="Mısır" />
+    <Country code="EH" en="Western Sahara" tr="Batı Sahra" />
+    <Country code="ER" en="Eritrea" tr="Eritre" />
+    <Country code="ES" en="Spain" tr="İspanya" />
+    <Country code="ET" en="Ethiopia" tr="Etiyopya" />
+    <Country code="FI" en="Finland" tr="Finlandiya" />
+    <Country code="FJ" en="Fiji" tr="Fiji" />
+    <Country code="FK" en="Falkland Islands" tr="Falkland Adaları" />
+    <Country code="FM" en="Micronesia" tr="Mikronezya" />
+    <Country code="FO" en="Faroe Islands" tr="Faroe Adaları" />
+    <Country code="FR" en="France" tr="Fransa" />
+    <Country code="GA" en="Gabon" tr="Gabon" />
+    <Country code="GB" en="United Kingdom" tr="Birleşik Krallık" />
+    <Country code="GD" en="Grenada" tr="Grenada" />
+    <Country code="GE" en="Georgia" tr="Gürcistan" />
+    <Country code="GF" en="French Guiana" tr="Fransız Guyanası" />
+    <Country code="GG" en="Guernsey" tr="Guernsey" />
+    <Country code="GH" en="Ghana" tr="Gana" />
+    <Country code="GI" en="Gibraltar" tr="Cebelitarık" />
+    <Country code="GL" en="Greenland" tr="Grönland" />
+    <Country code="GM" en="Gambia" tr="Gambiya" />
+    <Country code="GN" en="Guinea" tr="Gine" />
+    <Country code="GP" en="Guadeloupe" tr="Guadeloupe" />
+    <Country code="GQ" en="Equatorial Guinea" tr="Ekvator Ginesi" />
+    <Country code="GR" en="Greece" tr="Yunanistan" />
+    <Country code="GS" en="South Georgia &amp; South Sandwich Islands" tr="Güney Georgia ve Güney Sandwich Adaları" />
+    <Country code="GT" en="Guatemala" tr="Guatemala" />
+    <Country code="GU" en="Guam" tr="Guam" />
+    <Country code="GW" en="Guinea-Bissau" tr="Gine-Bissau" />
+    <Country code="GY" en="Guyana" tr="Guyana" />
+    <Country code="HK" en="Hong Kong SAR China" tr="Çin Hong Kong ÖİB" />
+    <Country code="HM" en="Heard Island &amp; McDonald Islands" tr="Heard Adası ve McDonald Adaları" />
+    <Country code="HN" en="Honduras" tr="Honduras" />
+    <Country code="HR" en="Croatia" tr="Hırvatistan" />
+    <Country code="HT" en="Haiti" tr="Haiti" />
+    <Country code="HU" en="Hungary" tr="Macaristan" />
+    <Country code="ID" en="Indonesia" tr="Endonezya" />
+    <Country code="IE" en="Ireland" tr="İrlanda" />
+    <Country code="IL" en="Israel" tr="İsrail" />
+    <Country code="IM" en="Isle of Man" tr="Man Adası" />
+    <Country code="IN" en="India" tr="Hindistan" />
+    <Country code="IO" en="British Indian Ocean Territory" tr="Britanya Hint Okyanusu Toprakları" />
+    <Country code="IQ" en="Iraq" tr="Irak" />
+    <Country code="IR" en="Iran" tr="İran" />
+    <Country code="IS" en="Iceland" tr="İzlanda" />
+    <Country code="IT" en="Italy" tr="İtalya" />
+    <Country code="JE" en="Jersey" tr="Jersey" />
+    <Country code="JM" en="Jamaica" tr="Jamaika" />
+    <Country code="JO" en="Jordan" tr="Ürdün" />
+    <Country code="JP" en="Japan" tr="Japonya" />
+    <Country code="KE" en="Kenya" tr="Kenya" />
+    <Country code="KG" en="Kyrgyzstan" tr="Kırgızistan" />
+    <Country code="KH" en="Cambodia" tr="Kamboçya" />
+    <Country code="KI" en="Kiribati" tr="Kiribati" />
+    <Country code="KM" en="Comoros" tr="Komorlar" />
+    <Country code="KN" en="St. Kitts &amp; Nevis" tr="Saint Kitts ve Nevis" />
+    <Country code="KP" en="North Korea" tr="Kuzey Kore" />
+    <Country code="KR" en="South Korea" tr="Güney Kore" />
+    <Country code="KW" en="Kuwait" tr="Kuveyt" />
+    <Country code="KY" en="Cayman Islands" tr="Cayman Adaları" />
+    <Country code="KZ" en="Kazakhstan" tr="Kazakistan" />
+    <Country code="LA" en="Laos" tr="Laos" />
+    <Country code="LB" en="Lebanon" tr="Lübnan" />
+    <Country code="LC" en="St. Lucia" tr="Saint Lucia" />
+    <Country code="LI" en="Liechtenstein" tr="Liechtenstein" />
+    <Country code="LK" en="Sri Lanka" tr="Sri Lanka" />
+    <Country code="LR" en="Liberia" tr="Liberya" />
+    <Country code="LS" en="Lesotho" tr="Lesotho" />
+    <Country code="LT" en="Lithuania" tr="Litvanya" />
+    <Country code="LU" en="Luxembourg" tr="Lüksemburg" />
+    <Country code="LV" en="Latvia" tr="Letonya" />
+    <Country code="LY" en="Libya" tr="Libya" />
+    <Country code="MA" en="Morocco" tr="Fas" />
+    <Country code="MC" en="Monaco" tr="Monako" />
+    <Country code="MD" en="Moldova" tr="Moldova" />
+    <Country code="ME" en="Montenegro" tr="Karadağ" />
+    <Country code="MF" en="St. Martin" tr="Saint Martin" />
+    <Country code="MG" en="Madagascar" tr="Madagaskar" />
+    <Country code="MH" en="Marshall Islands" tr="Marshall Adaları" />
+    <Country code="MK" en="North Macedonia" tr="Kuzey Makedonya" />
+    <Country code="ML" en="Mali" tr="Mali" />
+    <Country code="MM" en="Myanmar (Burma)" tr="Myanmar (Burma)" />
+    <Country code="MN" en="Mongolia" tr="Moğolistan" />
+    <Country code="MO" en="Macao SAR China" tr="Çin Makao ÖİB" />
+    <Country code="MP" en="Northern Mariana Islands" tr="Kuzey Mariana Adaları" />
+    <Country code="MQ" en="Martinique" tr="Martinik" />
+    <Country code="MR" en="Mauritania" tr="Moritanya" />
+    <Country code="MS" en="Montserrat" tr="Montserrat" />
+    <Country code="MT" en="Malta" tr="Malta" />
+    <Country code="MU" en="Mauritius" tr="Mauritius" />
+    <Country code="MV" en="Maldives" tr="Maldivler" />
+    <Country code="MW" en="Malawi" tr="Malavi" />
+    <Country code="MX" en="Mexico" tr="Meksika" />
+    <Country code="MY" en="Malaysia" tr="Malezya" />
+    <Country code="MZ" en="Mozambique" tr="Mozambik" />
+    <Country code="NA" en="Namibia" tr="Namibya" />
+    <Country code="NC" en="New Caledonia" tr="Yeni Kaledonya" />
+    <Country code="NE" en="Niger" tr="Nijer" />
+    <Country code="NF" en="Norfolk Island" tr="Norfolk Adası" />
+    <Country code="NG" en="Nigeria" tr="Nijerya" />
+    <Country code="NI" en="Nicaragua" tr="Nikaragua" />
+    <Country code="NL" en="Netherlands" tr="Hollanda" />
+    <Country code="NO" en="Norway" tr="Norveç" />
+    <Country code="NP" en="Nepal" tr="Nepal" />
+    <Country code="NR" en="Nauru" tr="Nauru" />
+    <Country code="NU" en="Niue" tr="Niue" />
+    <Country code="NZ" en="New Zealand" tr="Yeni Zelanda" />
+    <Country code="OM" en="Oman" tr="Umman" />
+    <Country code="PA" en="Panama" tr="Panama" />
+    <Country code="PE" en="Peru" tr="Peru" />
+    <Country code="PF" en="French Polynesia" tr="Fransız Polinezyası" />
+    <Country code="PG" en="Papua New Guinea" tr="Papua Yeni Gine" />
+    <Country code="PH" en="Philippines" tr="Filipinler" />
+    <Country code="PK" en="Pakistan" tr="Pakistan" />
+    <Country code="PL" en="Poland" tr="Polonya" />
+    <Country code="PM" en="St. Pierre &amp; Miquelon" tr="Saint Pierre ve Miquelon" />
+    <Country code="PN" en="Pitcairn Islands" tr="Pitcairn Adaları" />
+    <Country code="PR" en="Puerto Rico" tr="Porto Riko" />
+    <Country code="PS" en="Palestinian Territories" tr="Filistin Bölgeleri" />
+    <Country code="PT" en="Portugal" tr="Portekiz" />
+    <Country code="PW" en="Palau" tr="Palau" />
+    <Country code="PY" en="Paraguay" tr="Paraguay" />
+    <Country code="QA" en="Qatar" tr="Katar" />
+    <Country code="RE" en="Réunion" tr="Reunion" />
+    <Country code="RO" en="Romania" tr="Romanya" />
+    <Country code="RS" en="Serbia" tr="Sırbistan" />
+    <Country code="RU" en="Russia" tr="Rusya" />
+    <Country code="RW" en="Rwanda" tr="Ruanda" />
+    <Country code="SA" en="Saudi Arabia" tr="Suudi Arabistan" />
+    <Country code="SB" en="Solomon Islands" tr="Solomon Adaları" />
+    <Country code="SC" en="Seychelles" tr="Seyşeller" />
+    <Country code="SD" en="Sudan" tr="Sudan" />
+    <Country code="SE" en="Sweden" tr="İsveç" />
+    <Country code="SG" en="Singapore" tr="Singapur" />
+    <Country code="SH" en="St. Helena, Ascension &amp; Tristan da Cunha" tr="Saint Helena" />
+    <Country code="SI" en="Slovenia" tr="Slovenya" />
+    <Country code="SJ" en="Svalbard &amp; Jan Mayen" tr="Svalbard ve Jan Mayen" />
+    <Country code="SK" en="Slovakia" tr="Slovakya" />
+    <Country code="SL" en="Sierra Leone" tr="Sierra Leone" />
+    <Country code="SM" en="San Marino" tr="San Marino" />
+    <Country code="SN" en="Senegal" tr="Senegal" />
+    <Country code="SO" en="Somalia" tr="Somali" />
+    <Country code="SR" en="Suriname" tr="Surinam" />
+    <Country code="SS" en="South Sudan" tr="Güney Sudan" />
+    <Country code="ST" en="São Tomé &amp; Príncipe" tr="Sao Tome ve Principe" />
+    <Country code="SV" en="El Salvador" tr="El Salvador" />
+    <Country code="SX" en="Sint Maarten" tr="Sint Maarten" />
+    <Country code="SY" en="Syria" tr="Suriye" />
+    <Country code="SZ" en="Eswatini" tr="Esvatini" />
+    <Country code="TC" en="Turks &amp; Caicos Islands" tr="Turks ve Caicos Adaları" />
+    <Country code="TD" en="Chad" tr="Çad" />
+    <Country code="TF" en="French Southern and Antarctic Lands" tr="Fransız Güney Toprakları" />
+    <Country code="TG" en="Togo" tr="Togo" />
+    <Country code="TH" en="Thailand" tr="Tayland" />
+    <Country code="TJ" en="Tajikistan" tr="Tacikistan" />
+    <Country code="TK" en="Tokelau" tr="Tokelau" />
+    <Country code="TL" en="Timor-Leste" tr="Timor-Leste" />
+    <Country code="TM" en="Turkmenistan" tr="Türkmenistan" />
+    <Country code="TN" en="Tunisia" tr="Tunus" />
+    <Country code="TO" en="Tonga" tr="Tonga" />
+    <Country code="TR" en="Türkiye" tr="Türkiye" />
+    <Country code="TT" en="Trinidad &amp; Tobago" tr="Trinidad ve Tobago" />
+    <Country code="TV" en="Tuvalu" tr="Tuvalu" />
+    <Country code="TW" en="Taiwan" tr="Tayvan" />
+    <Country code="TZ" en="Tanzania" tr="Tanzanya" />
+    <Country code="UA" en="Ukraine" tr="Ukrayna" />
+    <Country code="UG" en="Uganda" tr="Uganda" />
+    <Country code="UM" en="U.S. Outlying Islands" tr="ABD Küçük Harici Adaları" />
+    <Country code="US" en="United States" tr="Amerika Birleşik Devletleri" />
+    <Country code="UY" en="Uruguay" tr="Uruguay" />
+    <Country code="UZ" en="Uzbekistan" tr="Özbekistan" />
+    <Country code="VA" en="Vatican City" tr="Vatikan" />
+    <Country code="VC" en="St. Vincent &amp; Grenadines" tr="Saint Vincent ve Grenadinler" />
+    <Country code="VE" en="Venezuela" tr="Venezuela" />
+    <Country code="VG" en="British Virgin Islands" tr="Britanya Virjin Adaları" />
+    <Country code="VI" en="U.S. Virgin Islands" tr="ABD Virjin Adaları" />
+    <Country code="VN" en="Vietnam" tr="Vietnam" />
+    <Country code="VU" en="Vanuatu" tr="Vanuatu" />
+    <Country code="WF" en="Wallis &amp; Futuna" tr="Wallis ve Futuna" />
+    <Country code="WS" en="Samoa" tr="Samoa" />
+    <Country code="YE" en="Yemen" tr="Yemen" />
+    <Country code="YT" en="Mayotte" tr="Mayotte" />
+    <Country code="ZA" en="South Africa" tr="Güney Afrika" />
+    <Country code="ZM" en="Zambia" tr="Zambiya" />
+    <Country code="ZW" en="Zimbabwe" tr="Zimbabve" />
+  </Countries>
+</Localization>

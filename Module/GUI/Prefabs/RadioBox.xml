@@ -1,0 +1,390 @@
+<Prefab>
+  <Window>
+    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true">
+      <Children>
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.48" IsVisible="@Expanded" />
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1280" SuggestedHeight="730" HorizontalAlignment="Center" VerticalAlignment="Center" IsVisible="@Expanded">
+          <Children>
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Panel" DoNotAcceptEvents="true" />
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="565" SuggestedHeight="90" MarginLeft="200" MarginTop="15" Brush="GameMenu.InfoText" Brush.FontSize="57" Brush.TextHorizontalAlignment="Left" Text="@Title" DoNotAcceptEvents="true" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="2" SuggestedHeight="438" MarginLeft="316" MarginTop="147" Sprite="BlankWhiteSquare_9" Color="#967652FF" AlphaFactor="0.62" DoNotAcceptEvents="true" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1" SuggestedHeight="65" MarginLeft="285" MarginTop="616" Sprite="BlankWhiteSquare_9" Color="#967652FF" AlphaFactor="0.62" DoNotAcceptEvents="true" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="1" SuggestedHeight="65" MarginLeft="465" MarginTop="616" Sprite="BlankWhiteSquare_9" Color="#967652FF" AlphaFactor="0.62" DoNotAcceptEvents="true" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="850" SuggestedHeight="1" MarginLeft="356" MarginTop="186" Sprite="BlankWhiteSquare_9" Color="#967652FF" AlphaFactor="0.62" DoNotAcceptEvents="true" />
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="225" SuggestedHeight="52" MarginLeft="779" MarginTop="30" Brush="SPOptions.Dropdown.Center.Text" Brush.FontSize="25" Brush.TextHorizontalAlignment="Right" Text="@ResumeGameText" DoNotAcceptEvents="true" IsVisible="@GameplayPaused" />
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="144" SuggestedHeight="40" MarginLeft="1021" MarginTop="38" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteOpenSettings" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="8" MarginRight="8" Brush="GameMenu.InfoText" Brush.FontSize="22" Brush.TextHorizontalAlignment="Center" Text="@SettingsText" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="54" SuggestedHeight="54" MarginLeft="1185" MarginTop="31" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteToggle" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Close" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="268" SuggestedHeight="337" MarginLeft="32" MarginTop="194" DoNotAcceptEvents="true">
+              <Children>
+                <ScrollablePanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipRect="Clip" InnerPanel="Clip\Lists" VerticalScrollbar="..\Scrollbar" AutoHideScrollBars="true" MarginRight="13" MarginLeft="7" MarginTop="5" MarginBottom="5">
+                  <Children>
+                    <Widget Id="Clip" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true" DoNotAcceptEvents="true">
+                      <Children>
+                        <ListPanel Id="Lists" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" DataSource="{Categories}" DoNotAcceptEvents="true">
+                          <ItemTemplate>
+                            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="52" DoNotAcceptEvents="true">
+                              <Children>
+                                <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="5" MarginRight="3" MarginTop="2" MarginBottom="2" Brush="BannerlordRadio.Hit" IsSelected="@IsCurrent" DoNotPassEventsToChildren="true" Command.Click="ExecutePlay" UpdateChildrenStates="true">
+                                  <Children>
+                                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" AlphaFactor="0.40" />
+                                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Selected" DoNotAcceptEvents="true" IsVisible="@IsCurrent" />
+                                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="19" MarginRight="10" Brush="GameMenu.InfoText" Brush.FontSize="25" Brush.TextHorizontalAlignment="Left" Text="@Text" DoNotAcceptEvents="true" />
+                                    <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+                                  </Children>
+                                </ButtonWidget>
+                              </Children>
+                            </Widget>
+                          </ItemTemplate>
+                        </ListPanel>
+                      </Children>
+                    </Widget>
+                  </Children>
+                </ScrollablePanel>
+                <ScrollbarWidget Id="Scrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="10" HorizontalAlignment="Right" MarginRight="2" MarginTop="5" MarginBottom="5" AlignmentAxis="Vertical" Sprite="BannerlordRadio.Plate" Handle="Handle" MinValue="0" MaxValue="100">
+                  <Children>
+                    <Widget Id="Handle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="10" MinHeight="15" Sprite="BannerlordRadio.Knob" />
+                  </Children>
+                </ScrollbarWidget>
+              </Children>
+            </Widget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="264" SuggestedHeight="47" MarginLeft="35" MarginTop="535" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteCreatePlaylist" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.InfoText" Brush.FontSize="22" Brush.TextHorizontalAlignment="Center" Text="@CreateText" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="245" SuggestedHeight="60" MarginLeft="359" MarginTop="127" Brush="GameMenu.InfoText" Brush.FontSize="34" Brush.TextHorizontalAlignment="Left" Text="@CategoryText" DoNotAcceptEvents="true" />
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="156" SuggestedHeight="40" MarginLeft="613" MarginTop="137" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteAddStation" IsVisible="@IsStationsSelected" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.InfoText" Brush.FontSize="22" Brush.TextHorizontalAlignment="Center" Text="@AddStationText" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="156" SuggestedHeight="40" MarginLeft="777" MarginTop="137" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteChooseCountry" IsVisible="@IsStationsSelected" IsEnabled="@CanScanCountry" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.InfoText" Brush.FontSize="22" Brush.TextHorizontalAlignment="Center" Text="@CountryScanText" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="135" SuggestedHeight="40" MarginLeft="936" MarginTop="137" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteSavedStations" IsVisible="@ShowingCountry" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.InfoText" Brush.FontSize="22" Brush.TextHorizontalAlignment="Center" Text="@SavedStationsText" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="144" SuggestedHeight="40" MarginLeft="777" MarginTop="137" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteOpenFolder" IsVisible="@IsFolderListSelected" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.InfoText" Brush.FontSize="22" Brush.TextHorizontalAlignment="Center" Text="@FolderText" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="139" SuggestedHeight="40" MarginLeft="929" MarginTop="137" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteDeletePlaylist" IsVisible="@IsFolderListSelected" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.InfoText" Brush.FontSize="22" Brush.TextHorizontalAlignment="Center" Text="@DeleteText" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="125" SuggestedHeight="40" MarginLeft="1078" MarginTop="137" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteRefresh" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.InfoText" Brush.FontSize="22" Brush.TextHorizontalAlignment="Center" Text="@RefreshText" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="905" SuggestedHeight="386" MarginLeft="331" MarginTop="197" DoNotAcceptEvents="true">
+              <Children>
+                <ScrollablePanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipRect="Clip" InnerPanel="Clip\Songs" VerticalScrollbar="..\Scrollbar" AutoHideScrollBars="true" MarginRight="13" MarginLeft="7" MarginTop="5" MarginBottom="5">
+                  <Children>
+                    <Widget Id="Clip" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true" DoNotAcceptEvents="true">
+                      <Children>
+                        <ListPanel Id="Songs" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" DataSource="{Rows}" DoNotAcceptEvents="true">
+                          <ItemTemplate>
+                            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="49" DoNotAcceptEvents="true">
+                              <Children>
+                                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="18" Brush="SPOptions.Dropdown.Center.Text" Brush.FontSize="23" Brush.TextHorizontalAlignment="Left" IsVisible="@IsHeading" Text="@Text" DoNotAcceptEvents="true" />
+                                <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="5" MarginRight="96" MarginTop="2" MarginBottom="2" Brush="BannerlordRadio.Hit" IsSelected="@IsCurrent" IsVisible="@IsSong" DoNotPassEventsToChildren="true" Command.Click="ExecutePlay" UpdateChildrenStates="true">
+                                  <Children>
+                                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" AlphaFactor="0.40" />
+                                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Selected" DoNotAcceptEvents="true" IsVisible="@IsCurrent" />
+                                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="19" MarginRight="50" Brush="GameMenu.InfoText" Brush.FontSize="25" Brush.TextHorizontalAlignment="Left" Text="@Text" DoNotAcceptEvents="true" />
+                                    <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+                                  </Children>
+                                </ButtonWidget>
+                                <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="42" HorizontalAlignment="Right" MarginRight="50" MarginTop="4" MarginBottom="4" Brush="BannerlordRadio.Hit" IsVisible="@CanEdit" DoNotPassEventsToChildren="true" Command.Click="ExecuteRename" UpdateChildrenStates="true">
+                                  <Children>
+                                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="SPOptions.Dropdown.Center.Text" Brush.FontSize="26" Brush.TextHorizontalAlignment="Center" MarginLeft="8" MarginTop="1" Text="@EditGlyph" DoNotAcceptEvents="true" />
+                                    <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+                                  </Children>
+                                </ButtonWidget>
+                                <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="42" HorizontalAlignment="Right" MarginRight="4" MarginTop="4" MarginBottom="4" Brush="BannerlordRadio.Hit" IsVisible="@CanRemove" DoNotPassEventsToChildren="true" Command.Click="ExecuteRemove" UpdateChildrenStates="true">
+                                  <Children>
+                                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="SPOptions.Dropdown.Center.Text" Brush.FontSize="26" Brush.TextHorizontalAlignment="Center" Text="×" DoNotAcceptEvents="true" />
+                                    <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+                                  </Children>
+                                </ButtonWidget>
+                              </Children>
+                            </Widget>
+                          </ItemTemplate>
+                        </ListPanel>
+                      </Children>
+                    </Widget>
+                  </Children>
+                </ScrollablePanel>
+                <ScrollbarWidget Id="Scrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="10" HorizontalAlignment="Right" MarginRight="2" MarginTop="5" MarginBottom="5" AlignmentAxis="Vertical" Sprite="BannerlordRadio.Plate" Handle="Handle" MinValue="0" MaxValue="100">
+                  <Children>
+                    <Widget Id="Handle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="10" MinHeight="15" Sprite="BannerlordRadio.Knob" />
+                  </Children>
+                </ScrollbarWidget>
+              </Children>
+            </Widget>
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="810" SuggestedHeight="60" MarginLeft="385" MarginTop="315" Brush="SPOptions.Dropdown.Center.Text" Brush.FontSize="24" Brush.TextHorizontalAlignment="Center" Text="@EmptyText" DoNotAcceptEvents="true" IsVisible="@IsEmpty" />
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="59" SuggestedHeight="50" MarginLeft="60" MarginTop="624" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecutePrevious" IsEnabled="@CanNavigate" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Previous" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="79" SuggestedHeight="79" MarginLeft="133" MarginTop="608" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecutePlayPause" IsEnabled="@CanPlay" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Play" DoNotAcceptEvents="true" IsVisible="@ShowPlay" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Pause" DoNotAcceptEvents="true" IsVisible="@Playing" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="59" SuggestedHeight="50" MarginLeft="225" MarginTop="624" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteNext" IsEnabled="@CanNavigate" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Next" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="57" SuggestedHeight="48" MarginLeft="322" MarginTop="625" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteShuffle" IsSelected="@Shuffle" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Selected" DoNotAcceptEvents="true" IsVisible="@Shuffle" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Shuffle" DoNotAcceptEvents="true" MarginLeft="3" MarginRight="3" MarginTop="3" MarginBottom="3" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="28" SuggestedHeight="3" MarginLeft="14" MarginTop="48" Sprite="BlankWhiteSquare_9" Color="#967652FF" AlphaFactor="0.62" DoNotAcceptEvents="true" IsVisible="@Shuffle" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="57" SuggestedHeight="48" MarginLeft="391" MarginTop="625" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteRepeat" IsSelected="@Repeat" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Selected" DoNotAcceptEvents="true" IsVisible="@Repeat" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Repeat" DoNotAcceptEvents="true" MarginLeft="3" MarginRight="3" MarginTop="3" MarginBottom="3" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="28" SuggestedHeight="3" MarginLeft="14" MarginTop="48" Sprite="BlankWhiteSquare_9" Color="#967652FF" AlphaFactor="0.62" DoNotAcceptEvents="true" IsVisible="@Repeat" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="109" SuggestedHeight="45" MarginLeft="483" MarginTop="626" Brush="SPOptions.Dropdown.Center.Text" Brush.FontSize="23" Brush.TextHorizontalAlignment="Left" Text="@VolumeText" DoNotAcceptEvents="true" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="260" SuggestedHeight="45" MarginLeft="588" MarginTop="626" DoNotAcceptEvents="true">
+              <Children>
+                <SliderWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Handle="Knob" Filler="Fill" IsDiscrete="true" MinValueInt="0" MaxValueInt="200" ValueInt="@Volume" DoNotUpdateHandleSize="true">
+                  <Children>
+                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="15" MarginBottom="15" Sprite="BannerlordRadio.Track" DoNotAcceptEvents="true" />
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="250" SuggestedHeight="4" MarginLeft="4" MarginTop="20" Id="Fill" Sprite="BlankWhiteSquare_9" Color="#C79346FF" DoNotAcceptEvents="true" />
+                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="23" SuggestedHeight="23" Sprite="BannerlordRadio.Knob" Id="Knob" />
+                  </Children>
+                </SliderWidget>
+              </Children>
+            </Widget>
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="360" SuggestedHeight="45" MarginLeft="855" MarginTop="625" Brush="SPOptions.Dropdown.Center.Text" Brush.FontSize="23" Brush.TextHorizontalAlignment="Right" Text="@SongText" DoNotAcceptEvents="true" />
+          </Children>
+        </Widget>
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.56" IsVisible="@IsDialogOpen" />
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="580" SuggestedHeight="563" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="BannerlordRadio.Plate" IsVisible="@IsChoosingLanguage">
+          <Children>
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="430" SuggestedHeight="48" MarginLeft="37" MarginTop="21" Brush="GameMenu.InfoText" Brush.FontSize="34" Brush.TextHorizontalAlignment="Left" Text="@SettingsText" DoNotAcceptEvents="true" />
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="43" SuggestedHeight="43" MarginLeft="501" MarginTop="23" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteCancelDialog" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Close" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="505" SuggestedHeight="1" MarginLeft="37" MarginTop="73" Sprite="BlankWhiteSquare_9" Color="#967652FF" DoNotAcceptEvents="true" />
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="453" SuggestedHeight="44" MarginLeft="37" MarginTop="80" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteToggleGameMusic" IsSelected="@GameMusicEnabled" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Selected" DoNotAcceptEvents="true" IsVisible="@GameMusicEnabled" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="15" MarginRight="15" Brush="GameMenu.InfoText" Brush.FontSize="23" Brush.TextHorizontalAlignment="Left" Text="@GameMusicText" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget UpdateChildrenStates="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="44" SuggestedHeight="44" MarginLeft="498" MarginTop="80" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.HoverBegin="ExecuteShowGameMusicHint" Command.HoverEnd="ExecuteHideGameMusicHint">
+              <Children>
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="26" SuggestedHeight="26" HorizontalAlignment="Center" VerticalAlignment="Center" Sprite="BannerlordRadio.Knob" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.InfoGlyph" Text="i" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="510" SuggestedHeight="405" MarginLeft="34" MarginTop="130" DoNotAcceptEvents="true">
+              <Children>
+                <ScrollablePanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="14" ClipRect="Clip" InnerPanel="Clip\Choices" VerticalScrollbar="..\LanguageScrollbar" AutoHideScrollBars="true">
+                  <Children>
+                    <Widget Id="Clip" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true" DoNotAcceptEvents="true">
+                      <Children>
+                        <ListPanel Id="Choices" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" DataSource="{Languages}" DoNotAcceptEvents="true">
+                          <ItemTemplate>
+                            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="48" DoNotAcceptEvents="true">
+                              <Children>
+                                <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="3" MarginBottom="3" Brush="BannerlordRadio.Hit" IsSelected="@IsCurrent" DoNotPassEventsToChildren="true" Command.Click="ExecutePlay" UpdateChildrenStates="true">
+                                  <Children>
+                                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Selected" DoNotAcceptEvents="true" IsVisible="@IsCurrent" />
+                                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="15" MarginRight="15" Brush="GameMenu.InfoText" Brush.FontSize="24" Brush.TextHorizontalAlignment="Left" Text="@Text" DoNotAcceptEvents="true" />
+                                    <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+                                  </Children>
+                                </ButtonWidget>
+                              </Children>
+                            </Widget>
+                          </ItemTemplate>
+                        </ListPanel>
+                      </Children>
+                    </Widget>
+                  </Children>
+                </ScrollablePanel>
+                <ScrollbarWidget Id="LanguageScrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="10" HorizontalAlignment="Right" MarginTop="3" MarginBottom="3" AlignmentAxis="Vertical" Sprite="BannerlordRadio.Plate" Handle="Handle" MinValue="0" MaxValue="100">
+                  <Children>
+                    <Widget Id="Handle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="10" MinHeight="15" Sprite="BannerlordRadio.Knob" />
+                  </Children>
+                </ScrollbarWidget>
+              </Children>
+            </Widget>
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="505" SuggestedHeight="126" MarginLeft="37" MarginTop="126" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" IsVisible="@ShowGameMusicHint">
+              <Children>
+                <RichTextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="463" SuggestedHeight="47" MarginLeft="21" MarginTop="14" Brush="GameMenu.InfoText" Brush.FontSize="20" Brush.TextHorizontalAlignment="Left" Text="@GameMusicHintOn" DoNotAcceptEvents="true" />
+                <RichTextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="463" SuggestedHeight="49" MarginLeft="21" MarginTop="67" Brush="GameMenu.InfoText" Brush.FontSize="20" Brush.TextHorizontalAlignment="Left" Text="@GameMusicHintOff" DoNotAcceptEvents="true" />
+              </Children>
+            </Widget>
+          </Children>
+        </Widget>
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="640" SuggestedHeight="510" HorizontalAlignment="Center" VerticalAlignment="Center" IsVisible="@IsChoosingCountry">
+          <Children>
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="55" MarginLeft="34" MarginTop="13" Brush="GameMenu.InfoText" Brush.FontSize="34" Brush.TextHorizontalAlignment="Left" Text="@DialogTitle" DoNotAcceptEvents="true" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="1" MarginLeft="34" MarginTop="69" Sprite="BlankWhiteSquare_9" Color="#A0804EFF" DoNotAcceptEvents="true" />
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="340" SuggestedHeight="35" MarginLeft="34" MarginTop="80" Brush="SPOptions.Dropdown.Center.Text" Brush.FontSize="23" Brush.TextHorizontalAlignment="Left" Text="@NamePrompt" DoNotAcceptEvents="true" IsVisible="@IsCreating" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="145" SuggestedHeight="38" MarginLeft="420" MarginTop="78" IsVisible="@IsCreating" Sprite="BannerlordRadio.Plate">
+              <Children>
+                <EditableTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="13" MarginRight="13" Brush="Review.NameInput.Text" Brush.FontSize="19" Brush.TextHorizontalAlignment="Left" RealText="@PlaylistName" />
+              </Children>
+            </Widget>
+
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="24" MarginLeft="34" MarginTop="116" Brush="SPOptions.Dropdown.Center.Text" Brush.FontSize="18" Brush.TextHorizontalAlignment="Left" Text="@NameError" DoNotAcceptEvents="true" IsVisible="@IsCreating" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="510" SuggestedHeight="288" MarginLeft="34" MarginTop="141" DoNotAcceptEvents="true">
+              <Children>
+                <ScrollablePanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginRight="14" ClipRect="Clip" InnerPanel="Clip\Choices" VerticalScrollbar="..\CountryScrollbar" AutoHideScrollBars="true">
+                  <Children>
+                    <Widget Id="Clip" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true" DoNotAcceptEvents="true">
+                      <Children>
+                        <ListPanel Id="Choices" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" StackLayout.LayoutMethod="VerticalTopToBottom" DataSource="{Countries}" DoNotAcceptEvents="true">
+                          <ItemTemplate>
+                            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="37" DoNotAcceptEvents="true">
+                              <Children>
+                                <ButtonWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginTop="3" MarginBottom="3" Brush="BannerlordRadio.Hit" IsSelected="@IsCurrent" DoNotPassEventsToChildren="true" Command.Click="ExecutePlay" UpdateChildrenStates="true">
+                                  <Children>
+                                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Selected" DoNotAcceptEvents="true" IsVisible="@IsCurrent" />
+                                    <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="15" MarginRight="15" Brush="GameMenu.InfoText" Brush.FontSize="21" Brush.TextHorizontalAlignment="Left" Text="@Text" DoNotAcceptEvents="true" />
+                                    <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+                                  </Children>
+                                </ButtonWidget>
+                              </Children>
+                            </Widget>
+                          </ItemTemplate>
+                        </ListPanel>
+                      </Children>
+                    </Widget>
+                  </Children>
+                </ScrollablePanel>
+                <ScrollbarWidget Id="CountryScrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="10" HorizontalAlignment="Right" MarginTop="3" MarginBottom="3" AlignmentAxis="Vertical" Sprite="BannerlordRadio.Plate" Handle="Handle" MinValue="0" MaxValue="100">
+                  <Children>
+                    <Widget Id="Handle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="10" MinHeight="15" Sprite="BannerlordRadio.Knob" />
+                  </Children>
+                </ScrollbarWidget>
+              </Children>
+            </Widget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="171" SuggestedHeight="48" MarginLeft="240" MarginTop="443" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteCancelDialog" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Selected" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.InfoText" Brush.FontSize="22" Brush.TextHorizontalAlignment="Center" Text="@CancelText" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="171" SuggestedHeight="48" MarginLeft="421" MarginTop="443" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteConfirmDialog" IsEnabled="@CanConfirm" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.InfoText" Brush.FontSize="22" Brush.TextHorizontalAlignment="Center" Text="@DialogAction" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+          </Children>
+        </Widget>
+        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="640" SuggestedHeight="310" HorizontalAlignment="Center" VerticalAlignment="Center" IsVisible="@IsPlaylistDialogOpen">
+          <Children>
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="55" MarginLeft="34" MarginTop="13" Brush="GameMenu.InfoText" Brush.FontSize="34" Brush.TextHorizontalAlignment="Left" Text="@DialogTitle" DoNotAcceptEvents="true" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="1" MarginLeft="34" MarginTop="69" Sprite="BlankWhiteSquare_9" Color="#A0804EFF" DoNotAcceptEvents="true" />
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="480" SuggestedHeight="35" MarginLeft="34" MarginTop="80" Brush="SPOptions.Dropdown.Center.Text" Brush.FontSize="23" Brush.TextHorizontalAlignment="Left" Text="@NamePrompt" DoNotAcceptEvents="true" IsVisible="@IsCreating" />
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="85" SuggestedHeight="33" MarginLeft="516" MarginTop="81" Brush="BannerlordRadio.Hit" IsVisible="@IsEditingStation" DoNotPassEventsToChildren="true" Command.Click="ExecutePasteLink" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.InfoText" Brush.FontSize="21" Brush.TextHorizontalAlignment="Center" Text="@PasteLinkText" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="47" MarginLeft="34" MarginTop="119" IsVisible="@IsCreating" Sprite="BannerlordRadio.Plate">
+              <Children>
+                <EditableTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="13" MarginRight="13" Brush="Review.NameInput.Text" Brush.FontSize="19" Brush.TextHorizontalAlignment="Left" RealText="@PlaylistName" />
+              </Children>
+            </Widget>
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="20" MarginLeft="34" MarginTop="167" Brush="GameMenu.InfoText" Brush.FontSize="18" Text="@StationAddressText" DoNotAcceptEvents="true" IsVisible="@IsEditingStation" />
+            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="32" MarginLeft="34" MarginTop="187" IsVisible="@IsEditingStation" Sprite="BannerlordRadio.Plate">
+              <Children>
+                <EditableTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="13" MarginRight="13" Brush="Review.NameInput.Text" Brush.FontSize="19" Brush.TextHorizontalAlignment="Left" RealText="@StationAddress" />
+              </Children>
+            </Widget>
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="24" MarginLeft="34" MarginTop="218" Brush="SPOptions.Dropdown.Center.Text" Brush.FontSize="18" Brush.TextHorizontalAlignment="Left" Text="@NameError" DoNotAcceptEvents="true" IsVisible="@IsCreating" />
+            <TextWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="568" SuggestedHeight="100" MarginLeft="34" MarginTop="85" Brush="SPOptions.Dropdown.Center.Text" Brush.FontSize="25" Brush.TextHorizontalAlignment="Left" Text="@DeleteQuestion" IsVisible="@IsDeleting" DoNotAcceptEvents="true" />
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="171" SuggestedHeight="48" MarginLeft="240" MarginTop="245" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteCancelDialog" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Selected" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.InfoText" Brush.FontSize="22" Brush.TextHorizontalAlignment="Center" Text="@CancelText" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+            <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="171" SuggestedHeight="48" MarginLeft="421" MarginTop="245" Brush="BannerlordRadio.Hit" DoNotPassEventsToChildren="true" Command.Click="ExecuteConfirmDialog" IsEnabled="@CanConfirm" UpdateChildrenStates="true">
+              <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Plate" DoNotAcceptEvents="true" />
+                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="GameMenu.InfoText" Brush.FontSize="22" Brush.TextHorizontalAlignment="Center" Text="@DialogAction" DoNotAcceptEvents="true" />
+                <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+              </Children>
+            </ButtonWidget>
+          </Children>
+        </Widget>
+        <ButtonWidget UpdateChildrenStates="true" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="55" SuggestedHeight="65" HorizontalAlignment="Left" VerticalAlignment="Bottom" MarginLeft="31" MarginBottom="86" IsVisible="@Collapsed" DoNotPassEventsToChildren="true" Command.Click="ExecuteToggle" Brush="BannerlordRadio.Hit">
+          <Children>
+            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BannerlordRadio.Radio" DoNotAcceptEvents="true" />
+            <BrushWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="BannerlordRadio.PressFeedback" DoNotAcceptEvents="true" />
+          </Children>
+        </ButtonWidget>
+      </Children>
+    </Widget>
+  </Window>
+</Prefab>

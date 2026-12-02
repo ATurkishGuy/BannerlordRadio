@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+  <Name value="Bannerlord Radio"/>
+  <Id value="BannerlordRadio"/>
+  <Version value="v1.2.0"/>
+  <ModuleCategory value="Singleplayer"/>
+  <ModuleType value="Community"/>
+  <DependedModules>
+    <DependedModule Id="Native" DependentVersion="v1.5.7" Optional="false"/>
+  </DependedModules>
+  <SubModules>
+    <SubModule>
+      <Name value="BannerlordRadio"/>
+      <DLLName value="BannerlordRadio.dll"/>
+      <SubModuleClassType value="BannerlordRadio.SubModule"/>
+      <Tags/>
+    </SubModule>
+  </SubModules>
+</Module>

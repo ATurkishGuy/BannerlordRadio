@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <Version>1.1.0</Version>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <GameDir>D:\SteamLibrary\steamapps\common\Mount &amp; Blade II Bannerlord</GameDir>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)\bin\Win64_Shipping_Client\TaleWorlds.*.dll" Exclude="$(GameDir)\bin\Win64_Shipping_Client\TaleWorlds.Native.dll" Private="false" />
+    <Reference Include="$(GameDir)\bin\Win64_Shipping_Client\StbSharp.dll" Private="false" />
+    <EmbeddedResource Include="RadioLocalization.xml" LogicalName="BannerlordRadio.Localization.xml" />
+  </ItemGroup>
+</Project>
