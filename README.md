@@ -2,6 +2,10 @@
 
 An in-game music player and live internet radio player for Mount & Blade II: Bannerlord (singleplayer, Windows, built for v1.5.7).
 
+## Download
+
+Ready-to-play package (with songs and ffmpeg): [Releases - v1.2.0](https://github.com/ATurkishGuy/BannerlordRadio/releases/latest). Extract it into `<Bannerlord>\Modules\`.
+
 ## Features
 
 - Open/close at any time (main menu, campaign map, towns, battles) via the bottom-left icon or **F10**.
