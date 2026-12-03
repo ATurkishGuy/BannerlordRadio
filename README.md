@@ -1,10 +1,14 @@
 # Bannerlord Radio
 
-An in-game music player and live internet radio player for Mount & Blade II: Bannerlord (singleplayer, Windows, built for v1.5.7).
+An in-game music player and live internet radio player for Mount & Blade II: Bannerlord (singleplayer, Windows). The same source builds for Bannerlord v1.5.7 and v1.4.8.
 
 ## Download
 
-Ready-to-play package (with songs and ffmpeg): [Releases - v1.2.0](https://github.com/ATurkishGuy/BannerlordRadio/releases/latest). Extract it into `<Bannerlord>\Modules\`.
+Ready-to-play packages (with songs and ffmpeg), extract into `<Bannerlord>\Modules\`:
+- Bannerlord v1.5.7: [Release v1.2.0](https://github.com/ATurkishGuy/BannerlordRadio/releases/tag/v1.2.0)
+- Bannerlord v1.4.8: [Release v1.2.0 for Bannerlord v1.4.8](https://github.com/ATurkishGuy/BannerlordRadio/releases/tag/v1.2.0-bannerlord-v1.4.8)
+
+To build for v1.4.8, point `<GameDir>` at a v1.4.8 install (Steam beta branch `v1.4.8`) and set `DependentVersion="v1.4.8"` in `Module\SubModule.xml`.
 
 ## Features
 
