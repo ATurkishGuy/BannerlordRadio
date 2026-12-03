@@ -120,7 +120,7 @@ namespace BannerlordRadio
             bool pressed = !_f10Down && (down || (keyState & 1) != 0 || Input.IsKeyPressed(InputKey.F10));
             _f10Down = down;
             long now = Stopwatch.GetTimestamp();
-            if (!ScreenManager.IsWindowFocused || !pressed || now - _lastToggleAt < Stopwatch.Frequency / 8)
+            if (!GameFocused() || !pressed || now - _lastToggleAt < Stopwatch.Frequency / 8)
                 return false;
 
             _lastToggleAt = now;
@@ -129,6 +129,18 @@ namespace BannerlordRadio
 
         [DllImport("user32.dll")]
         private static extern short GetAsyncKeyState(int virtualKey);
+        // Game window has focus (GameFocused() does not exist before v1.5).
+        [System.Runtime.InteropServices.DllImport("user32.dll")]
+        private static extern IntPtr GetForegroundWindow();
+
+        [System.Runtime.InteropServices.DllImport("user32.dll")]
+        private static extern uint GetWindowThreadProcessId(IntPtr window, out uint processId);
+
+        private static bool GameFocused()
+        {
+            GetWindowThreadProcessId(GetForegroundWindow(), out uint pid);
+            return pid == (uint)System.Diagnostics.Process.GetCurrentProcess().Id;
+        }
 
         private void UpdateInput()
         {
